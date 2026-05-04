@@ -1,0 +1,55 @@
+<div>POST to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Wilbert&quot;,
+    &quot;lastName&quot;: &quot;Crona&quot;,
+    &quot;email&quot;: &quot;toby.wuckert@yahoo.com&quot;,
+    &quot;phone&quot;: &quot;1-509-616-7658 x3219&quot;,
+    &quot;username&quot;: &quot;brendon.gislason&quot;,
+    &quot;password&quot;: &quot;LUUTEh0o&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;374 George Ports&quot;,
+        &quot;city&quot;: &quot;East Dorothaville&quot;,
+        &quot;country&quot;: &quot;Macedonia&quot;,
+        &quot;zipCode&quot;: &quot;86737-2443&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-admin-placeholder</div>
+            <div>X-User-Type: admin</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 55e8e6fc-a5c5-445f-9cd0-a1aafc067383</div>
+            <div>X-Correlation-Id: 3b01116c-e550-4b11-8571-c6c2d62a6a12</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-admin-placeholder&#39; -H &#39;X-User-Type: admin&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 55e8e6fc-a5c5-445f-9cd0-a1aafc067383&#39; -H &#39;X-Correlation-Id: 3b01116c-e550-4b11-8571-c6c2d62a6a12&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Wilbert&quot;,
+    &quot;lastName&quot;: &quot;Crona&quot;,
+    &quot;email&quot;: &quot;toby.wuckert@yahoo.com&quot;,
+    &quot;phone&quot;: &quot;1-509-616-7658 x3219&quot;,
+    &quot;username&quot;: &quot;brendon.gislason&quot;,
+    &quot;password&quot;: &quot;LUUTEh0o&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;374 George Ports&quot;,
+        &quot;city&quot;: &quot;East Dorothaville&quot;,
+        &quot;country&quot;: &quot;Macedonia&quot;,
+        &quot;zipCode&quot;: &quot;86737-2443&quot;
+    }
+}&#39;
+    </div>
+

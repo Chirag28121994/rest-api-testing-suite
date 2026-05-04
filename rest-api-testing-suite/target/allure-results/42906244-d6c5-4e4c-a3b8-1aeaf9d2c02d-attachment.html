@@ -1,0 +1,55 @@
+<div>POST to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Salena&quot;,
+    &quot;lastName&quot;: &quot;Heathcote&quot;,
+    &quot;email&quot;: &quot;randee.greenfelder@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;339-352-3619 x1631&quot;,
+    &quot;username&quot;: &quot;jene.will&quot;,
+    &quot;password&quot;: &quot;*LJ73nvD3aIk&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;103 Deckow Track&quot;,
+        &quot;city&quot;: &quot;North Hankton&quot;,
+        &quot;country&quot;: &quot;Solomon Islands&quot;,
+        &quot;zipCode&quot;: &quot;66551-4184&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-admin-placeholder</div>
+            <div>X-User-Type: admin</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 1a969001-48e2-405a-9357-d169d83b7864</div>
+            <div>X-Correlation-Id: 00e3f709-b814-4407-93ee-355f58cdecc1</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-admin-placeholder&#39; -H &#39;X-User-Type: admin&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 1a969001-48e2-405a-9357-d169d83b7864&#39; -H &#39;X-Correlation-Id: 00e3f709-b814-4407-93ee-355f58cdecc1&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Salena&quot;,
+    &quot;lastName&quot;: &quot;Heathcote&quot;,
+    &quot;email&quot;: &quot;randee.greenfelder@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;339-352-3619 x1631&quot;,
+    &quot;username&quot;: &quot;jene.will&quot;,
+    &quot;password&quot;: &quot;*LJ73nvD3aIk&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;103 Deckow Track&quot;,
+        &quot;city&quot;: &quot;North Hankton&quot;,
+        &quot;country&quot;: &quot;Solomon Islands&quot;,
+        &quot;zipCode&quot;: &quot;66551-4184&quot;
+    }
+}&#39;
+    </div>
+

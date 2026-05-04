@@ -1,0 +1,55 @@
+<div>POST to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Michal&quot;,
+    &quot;lastName&quot;: &quot;Sauer&quot;,
+    &quot;email&quot;: &quot;elliott.klocko@gmail.com&quot;,
+    &quot;phone&quot;: &quot;(740) 267-5297 x4752&quot;,
+    &quot;username&quot;: &quot;tory.okon&quot;,
+    &quot;password&quot;: &quot;bLBWnnct7Pq#l0bJL&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;155 Crist Village&quot;,
+        &quot;city&quot;: &quot;West Mirtafurt&quot;,
+        &quot;country&quot;: &quot;Nepal&quot;,
+        &quot;zipCode&quot;: &quot;90008-8079&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 5e18a5bc-8574-4a8e-b59d-06f4bb332f44</div>
+            <div>X-Correlation-Id: 9f55f16e-07ce-4686-9a04-ca7dc355219d</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 5e18a5bc-8574-4a8e-b59d-06f4bb332f44&#39; -H &#39;X-Correlation-Id: 9f55f16e-07ce-4686-9a04-ca7dc355219d&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Michal&quot;,
+    &quot;lastName&quot;: &quot;Sauer&quot;,
+    &quot;email&quot;: &quot;elliott.klocko@gmail.com&quot;,
+    &quot;phone&quot;: &quot;(740) 267-5297 x4752&quot;,
+    &quot;username&quot;: &quot;tory.okon&quot;,
+    &quot;password&quot;: &quot;bLBWnnct7Pq#l0bJL&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;155 Crist Village&quot;,
+        &quot;city&quot;: &quot;West Mirtafurt&quot;,
+        &quot;country&quot;: &quot;Nepal&quot;,
+        &quot;zipCode&quot;: &quot;90008-8079&quot;
+    }
+}&#39;
+    </div>
+

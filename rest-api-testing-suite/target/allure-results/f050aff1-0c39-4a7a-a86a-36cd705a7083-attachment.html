@@ -1,0 +1,55 @@
+<div>POST to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Gerardo&quot;,
+    &quot;lastName&quot;: &quot;Wuckert&quot;,
+    &quot;email&quot;: &quot;denise.zulauf@gmail.com&quot;,
+    &quot;phone&quot;: &quot;1-623-414-1782 x2252&quot;,
+    &quot;username&quot;: &quot;min.ledner&quot;,
+    &quot;password&quot;: &quot;1sOK#AR1&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;8793 Emard Fork&quot;,
+        &quot;city&quot;: &quot;East Shavon&quot;,
+        &quot;country&quot;: &quot;Haiti&quot;,
+        &quot;zipCode&quot;: &quot;21752&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-premium-placeholder</div>
+            <div>X-User-Type: premium</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 22ba8dc1-e6ed-49ec-99cf-769b814c0ede</div>
+            <div>X-Correlation-Id: f9974c9b-eb13-43de-9849-d2f2257b1193</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-premium-placeholder&#39; -H &#39;X-User-Type: premium&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 22ba8dc1-e6ed-49ec-99cf-769b814c0ede&#39; -H &#39;X-Correlation-Id: f9974c9b-eb13-43de-9849-d2f2257b1193&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Gerardo&quot;,
+    &quot;lastName&quot;: &quot;Wuckert&quot;,
+    &quot;email&quot;: &quot;denise.zulauf@gmail.com&quot;,
+    &quot;phone&quot;: &quot;1-623-414-1782 x2252&quot;,
+    &quot;username&quot;: &quot;min.ledner&quot;,
+    &quot;password&quot;: &quot;1sOK#AR1&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;8793 Emard Fork&quot;,
+        &quot;city&quot;: &quot;East Shavon&quot;,
+        &quot;country&quot;: &quot;Haiti&quot;,
+        &quot;zipCode&quot;: &quot;21752&quot;
+    }
+}&#39;
+    </div>
+

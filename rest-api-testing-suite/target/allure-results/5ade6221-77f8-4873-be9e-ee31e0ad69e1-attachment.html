@@ -1,0 +1,55 @@
+<div>POST to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Jared&quot;,
+    &quot;lastName&quot;: &quot;Grant&quot;,
+    &quot;email&quot;: &quot;remona.johns@gmail.com&quot;,
+    &quot;phone&quot;: &quot;360.636.3653 x5734&quot;,
+    &quot;username&quot;: &quot;hyo.schultz&quot;,
+    &quot;password&quot;: &quot;GQG63e#**yC&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;107 Windy Forest&quot;,
+        &quot;city&quot;: &quot;New Yuonneview&quot;,
+        &quot;country&quot;: &quot;Nepal&quot;,
+        &quot;zipCode&quot;: &quot;01071&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 14b76486-73a1-4947-902d-64cb9e9c8b0d</div>
+            <div>X-Correlation-Id: 53da9db9-8d9b-409b-999e-9cf67db50953</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 14b76486-73a1-4947-902d-64cb9e9c8b0d&#39; -H &#39;X-Correlation-Id: 53da9db9-8d9b-409b-999e-9cf67db50953&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Jared&quot;,
+    &quot;lastName&quot;: &quot;Grant&quot;,
+    &quot;email&quot;: &quot;remona.johns@gmail.com&quot;,
+    &quot;phone&quot;: &quot;360.636.3653 x5734&quot;,
+    &quot;username&quot;: &quot;hyo.schultz&quot;,
+    &quot;password&quot;: &quot;GQG63e#**yC&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;107 Windy Forest&quot;,
+        &quot;city&quot;: &quot;New Yuonneview&quot;,
+        &quot;country&quot;: &quot;Nepal&quot;,
+        &quot;zipCode&quot;: &quot;01071&quot;
+    }
+}&#39;
+    </div>
+

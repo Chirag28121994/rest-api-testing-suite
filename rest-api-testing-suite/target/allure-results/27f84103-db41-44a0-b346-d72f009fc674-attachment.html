@@ -1,0 +1,55 @@
+<div>GET to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Rogelio&quot;,
+    &quot;lastName&quot;: &quot;Wilderman&quot;,
+    &quot;email&quot;: &quot;idalia.kulas@gmail.com&quot;,
+    &quot;phone&quot;: &quot;480-475-0732 x0825&quot;,
+    &quot;username&quot;: &quot;maryann.kohler&quot;,
+    &quot;password&quot;: &quot;hukK@zHEdyT!4oQDr&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;7274 Tromp Freeway&quot;,
+        &quot;city&quot;: &quot;Cremintown&quot;,
+        &quot;country&quot;: &quot;Congo&quot;,
+        &quot;zipCode&quot;: &quot;57618-1598&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 9aba5d96-cef3-46b9-906c-a255e50b9caa</div>
+            <div>X-Correlation-Id: 74295ebb-54c6-4311-8d29-8ceaaceda7d6</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X GET &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 9aba5d96-cef3-46b9-906c-a255e50b9caa&#39; -H &#39;X-Correlation-Id: 74295ebb-54c6-4311-8d29-8ceaaceda7d6&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Rogelio&quot;,
+    &quot;lastName&quot;: &quot;Wilderman&quot;,
+    &quot;email&quot;: &quot;idalia.kulas@gmail.com&quot;,
+    &quot;phone&quot;: &quot;480-475-0732 x0825&quot;,
+    &quot;username&quot;: &quot;maryann.kohler&quot;,
+    &quot;password&quot;: &quot;hukK@zHEdyT!4oQDr&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;7274 Tromp Freeway&quot;,
+        &quot;city&quot;: &quot;Cremintown&quot;,
+        &quot;country&quot;: &quot;Congo&quot;,
+        &quot;zipCode&quot;: &quot;57618-1598&quot;
+    }
+}&#39;
+    </div>
+

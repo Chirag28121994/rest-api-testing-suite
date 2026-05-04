@@ -1,0 +1,55 @@
+<div>POST to https://api-dev.latam.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Roger&quot;,
+    &quot;lastName&quot;: &quot;Stokes&quot;,
+    &quot;email&quot;: &quot;leroy.schulist@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;1-267-225-8394 x6333&quot;,
+    &quot;username&quot;: &quot;lyn.hintz&quot;,
+    &quot;password&quot;: &quot;#q7NrIW$&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;3615 Doyle Unions&quot;,
+        &quot;city&quot;: &quot;West Delsiehaven&quot;,
+        &quot;country&quot;: &quot;Poland&quot;,
+        &quot;zipCode&quot;: &quot;31928&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer null</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: latam</div>
+            <div>X-Request-Id: f67ce54b-2584-4a42-b44b-8a4bb33a80a7</div>
+            <div>X-Correlation-Id: 74f573c0-7fa4-4999-83f3-a36e404fda30</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://api-dev.latam.example.com/v1/users&#39; -H &#39;Authorization: Bearer null&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: latam&#39; -H &#39;X-Request-Id: f67ce54b-2584-4a42-b44b-8a4bb33a80a7&#39; -H &#39;X-Correlation-Id: 74f573c0-7fa4-4999-83f3-a36e404fda30&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Roger&quot;,
+    &quot;lastName&quot;: &quot;Stokes&quot;,
+    &quot;email&quot;: &quot;leroy.schulist@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;1-267-225-8394 x6333&quot;,
+    &quot;username&quot;: &quot;lyn.hintz&quot;,
+    &quot;password&quot;: &quot;#q7NrIW$&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;3615 Doyle Unions&quot;,
+        &quot;city&quot;: &quot;West Delsiehaven&quot;,
+        &quot;country&quot;: &quot;Poland&quot;,
+        &quot;zipCode&quot;: &quot;31928&quot;
+    }
+}&#39;
+    </div>
+

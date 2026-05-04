@@ -1,0 +1,55 @@
+<div>PUT to https://users-dev.us.example.com/v1/users/test-user-001</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Vincent&quot;,
+    &quot;lastName&quot;: &quot;Gerlach&quot;,
+    &quot;email&quot;: &quot;gerardo.altenwerth@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;1-614-707-1589 x0286&quot;,
+    &quot;username&quot;: &quot;ned.damore&quot;,
+    &quot;password&quot;: &quot;hT4AvPV$EsfHDW16OHM&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;621 Tiffiny Port&quot;,
+        &quot;city&quot;: &quot;Pegshire&quot;,
+        &quot;country&quot;: &quot;Niger&quot;,
+        &quot;zipCode&quot;: &quot;94465&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-admin-placeholder</div>
+            <div>X-User-Type: admin</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: ea3a9ee5-d61f-4d50-9f08-95ec3f132ac1</div>
+            <div>X-Correlation-Id: 9a7b0964-6de5-4cf8-9e1c-98527ffa1e57</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X PUT &#39;https://users-dev.us.example.com/v1/users/test-user-001&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-admin-placeholder&#39; -H &#39;X-User-Type: admin&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: ea3a9ee5-d61f-4d50-9f08-95ec3f132ac1&#39; -H &#39;X-Correlation-Id: 9a7b0964-6de5-4cf8-9e1c-98527ffa1e57&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Vincent&quot;,
+    &quot;lastName&quot;: &quot;Gerlach&quot;,
+    &quot;email&quot;: &quot;gerardo.altenwerth@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;1-614-707-1589 x0286&quot;,
+    &quot;username&quot;: &quot;ned.damore&quot;,
+    &quot;password&quot;: &quot;hT4AvPV$EsfHDW16OHM&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;621 Tiffiny Port&quot;,
+        &quot;city&quot;: &quot;Pegshire&quot;,
+        &quot;country&quot;: &quot;Niger&quot;,
+        &quot;zipCode&quot;: &quot;94465&quot;
+    }
+}&#39;
+    </div>
+

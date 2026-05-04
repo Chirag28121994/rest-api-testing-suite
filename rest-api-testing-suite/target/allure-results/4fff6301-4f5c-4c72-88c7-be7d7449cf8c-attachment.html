@@ -1,0 +1,45 @@
+<div>POST to https://orders-dev.us.example.com/v1/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;customerId&quot;: &quot;b2b-customer-001&quot;,
+    &quot;items&quot;: [
+        {
+            &quot;productId&quot;: &quot;prod-bulk-001&quot;,
+            &quot;quantity&quot;: 100
+        }
+    ],
+    &quot;shippingAddress&quot;: null
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>X-User-Type: b2b_partner</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 3f159010-569b-4d7f-98d7-2e3dd926208c</div>
+            <div>X-Correlation-Id: ac6ab348-5594-4244-ab19-7851578fb3d5</div>
+            <div>X-API-Key: api-key-dev-us-b2b-change-me</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://orders-dev.us.example.com/v1/orders&#39; -H &#39;X-User-Type: b2b_partner&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 3f159010-569b-4d7f-98d7-2e3dd926208c&#39; -H &#39;X-Correlation-Id: ac6ab348-5594-4244-ab19-7851578fb3d5&#39; -H &#39;X-API-Key: api-key-dev-us-b2b-change-me&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;customerId&quot;: &quot;b2b-customer-001&quot;,
+    &quot;items&quot;: [
+        {
+            &quot;productId&quot;: &quot;prod-bulk-001&quot;,
+            &quot;quantity&quot;: 100
+        }
+    ],
+    &quot;shippingAddress&quot;: null
+}&#39;
+    </div>
+

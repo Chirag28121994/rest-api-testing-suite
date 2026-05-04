@@ -1,0 +1,55 @@
+<div>GET to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Reggie&quot;,
+    &quot;lastName&quot;: &quot;Johns&quot;,
+    &quot;email&quot;: &quot;willard.weimann@gmail.com&quot;,
+    &quot;phone&quot;: &quot;1-918-203-3490 x2072&quot;,
+    &quot;username&quot;: &quot;jake.klein&quot;,
+    &quot;password&quot;: &quot;0P$f%$m3&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;26211 Schoen Lodge&quot;,
+        &quot;city&quot;: &quot;Klingmouth&quot;,
+        &quot;country&quot;: &quot;Ecuador&quot;,
+        &quot;zipCode&quot;: &quot;28697&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: fe315886-58dc-451f-8983-34be6052973f</div>
+            <div>X-Correlation-Id: 9c00b5da-de64-4d4e-8423-069cfba95a61</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X GET &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: fe315886-58dc-451f-8983-34be6052973f&#39; -H &#39;X-Correlation-Id: 9c00b5da-de64-4d4e-8423-069cfba95a61&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Reggie&quot;,
+    &quot;lastName&quot;: &quot;Johns&quot;,
+    &quot;email&quot;: &quot;willard.weimann@gmail.com&quot;,
+    &quot;phone&quot;: &quot;1-918-203-3490 x2072&quot;,
+    &quot;username&quot;: &quot;jake.klein&quot;,
+    &quot;password&quot;: &quot;0P$f%$m3&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;26211 Schoen Lodge&quot;,
+        &quot;city&quot;: &quot;Klingmouth&quot;,
+        &quot;country&quot;: &quot;Ecuador&quot;,
+        &quot;zipCode&quot;: &quot;28697&quot;
+    }
+}&#39;
+    </div>
+

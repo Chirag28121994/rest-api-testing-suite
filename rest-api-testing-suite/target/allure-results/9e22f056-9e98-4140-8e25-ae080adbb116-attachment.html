@@ -1,0 +1,55 @@
+<div>POST to https://api-dev.mea.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Ned&quot;,
+    &quot;lastName&quot;: &quot;Leannon&quot;,
+    &quot;email&quot;: &quot;hiram.mohr@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;1-956-557-2405 x6473&quot;,
+    &quot;username&quot;: &quot;seymour.rogahn&quot;,
+    &quot;password&quot;: &quot;FR8x3CI7WUbw605&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;06125 Etta Views&quot;,
+        &quot;city&quot;: &quot;Conroybury&quot;,
+        &quot;country&quot;: &quot;Republic of Korea&quot;,
+        &quot;zipCode&quot;: &quot;44042&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer null</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: mea</div>
+            <div>X-Request-Id: 9d547da8-f0b9-45e5-988c-55e1f30efab9</div>
+            <div>X-Correlation-Id: 8d4a31ea-aae0-4d7f-a641-00148f7dfdd4</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://api-dev.mea.example.com/v1/users&#39; -H &#39;Authorization: Bearer null&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: mea&#39; -H &#39;X-Request-Id: 9d547da8-f0b9-45e5-988c-55e1f30efab9&#39; -H &#39;X-Correlation-Id: 8d4a31ea-aae0-4d7f-a641-00148f7dfdd4&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Ned&quot;,
+    &quot;lastName&quot;: &quot;Leannon&quot;,
+    &quot;email&quot;: &quot;hiram.mohr@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;1-956-557-2405 x6473&quot;,
+    &quot;username&quot;: &quot;seymour.rogahn&quot;,
+    &quot;password&quot;: &quot;FR8x3CI7WUbw605&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;06125 Etta Views&quot;,
+        &quot;city&quot;: &quot;Conroybury&quot;,
+        &quot;country&quot;: &quot;Republic of Korea&quot;,
+        &quot;zipCode&quot;: &quot;44042&quot;
+    }
+}&#39;
+    </div>
+

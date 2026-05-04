@@ -1,0 +1,55 @@
+<div>GET to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Tasha&quot;,
+    &quot;lastName&quot;: &quot;Abshire&quot;,
+    &quot;email&quot;: &quot;ji.nitzsche@gmail.com&quot;,
+    &quot;phone&quot;: &quot;1-970-734-6330&quot;,
+    &quot;username&quot;: &quot;carma.conroy&quot;,
+    &quot;password&quot;: &quot;rO8*IG9@g&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;14349 Daugherty Gateway&quot;,
+        &quot;city&quot;: &quot;East Maxima&quot;,
+        &quot;country&quot;: &quot;Malta&quot;,
+        &quot;zipCode&quot;: &quot;89557&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: f884ef88-53ed-4257-91fc-51cc7ccbddec</div>
+            <div>X-Correlation-Id: 813f49f6-0333-423d-adc5-80c4544770ac</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X GET &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: f884ef88-53ed-4257-91fc-51cc7ccbddec&#39; -H &#39;X-Correlation-Id: 813f49f6-0333-423d-adc5-80c4544770ac&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Tasha&quot;,
+    &quot;lastName&quot;: &quot;Abshire&quot;,
+    &quot;email&quot;: &quot;ji.nitzsche@gmail.com&quot;,
+    &quot;phone&quot;: &quot;1-970-734-6330&quot;,
+    &quot;username&quot;: &quot;carma.conroy&quot;,
+    &quot;password&quot;: &quot;rO8*IG9@g&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;14349 Daugherty Gateway&quot;,
+        &quot;city&quot;: &quot;East Maxima&quot;,
+        &quot;country&quot;: &quot;Malta&quot;,
+        &quot;zipCode&quot;: &quot;89557&quot;
+    }
+}&#39;
+    </div>
+

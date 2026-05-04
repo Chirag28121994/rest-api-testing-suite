@@ -1,0 +1,55 @@
+<div>POST to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Sarina&quot;,
+    &quot;lastName&quot;: &quot;Kihn&quot;,
+    &quot;email&quot;: &quot;dave.johnson@gmail.com&quot;,
+    &quot;phone&quot;: &quot;937-557-7634 x4570&quot;,
+    &quot;username&quot;: &quot;brigid.jast&quot;,
+    &quot;password&quot;: &quot;p@#4yOA6j&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;3526 Waters Well&quot;,
+        &quot;city&quot;: &quot;South Claudestad&quot;,
+        &quot;country&quot;: &quot;Philippines&quot;,
+        &quot;zipCode&quot;: &quot;00457&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-premium-placeholder</div>
+            <div>X-User-Type: premium</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 9be807d0-5994-403b-8660-f3ddf354e857</div>
+            <div>X-Correlation-Id: 7e05cb43-cb3f-4a1b-a548-5d0181fa065a</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-premium-placeholder&#39; -H &#39;X-User-Type: premium&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 9be807d0-5994-403b-8660-f3ddf354e857&#39; -H &#39;X-Correlation-Id: 7e05cb43-cb3f-4a1b-a548-5d0181fa065a&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Sarina&quot;,
+    &quot;lastName&quot;: &quot;Kihn&quot;,
+    &quot;email&quot;: &quot;dave.johnson@gmail.com&quot;,
+    &quot;phone&quot;: &quot;937-557-7634 x4570&quot;,
+    &quot;username&quot;: &quot;brigid.jast&quot;,
+    &quot;password&quot;: &quot;p@#4yOA6j&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;3526 Waters Well&quot;,
+        &quot;city&quot;: &quot;South Claudestad&quot;,
+        &quot;country&quot;: &quot;Philippines&quot;,
+        &quot;zipCode&quot;: &quot;00457&quot;
+    }
+}&#39;
+    </div>
+

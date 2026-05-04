@@ -1,0 +1,55 @@
+<div>POST to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Robbi&quot;,
+    &quot;lastName&quot;: &quot;Klocko&quot;,
+    &quot;email&quot;: &quot;chanell.kunze@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;229-708-6451&quot;,
+    &quot;username&quot;: &quot;ignacio.blanda&quot;,
+    &quot;password&quot;: &quot;Y@Vj%9O7e*bh^&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;75954 Patsy Vista&quot;,
+        &quot;city&quot;: &quot;New Maurice&quot;,
+        &quot;country&quot;: &quot;South Georgia and the South Sandwich Islands&quot;,
+        &quot;zipCode&quot;: &quot;47599&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-admin-placeholder</div>
+            <div>X-User-Type: admin</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: a24803d1-c16a-4b41-b416-3b46663070ba</div>
+            <div>X-Correlation-Id: 9b64bf4a-62e4-496b-97ed-ec05bbff5bc2</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-admin-placeholder&#39; -H &#39;X-User-Type: admin&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: a24803d1-c16a-4b41-b416-3b46663070ba&#39; -H &#39;X-Correlation-Id: 9b64bf4a-62e4-496b-97ed-ec05bbff5bc2&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Robbi&quot;,
+    &quot;lastName&quot;: &quot;Klocko&quot;,
+    &quot;email&quot;: &quot;chanell.kunze@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;229-708-6451&quot;,
+    &quot;username&quot;: &quot;ignacio.blanda&quot;,
+    &quot;password&quot;: &quot;Y@Vj%9O7e*bh^&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;75954 Patsy Vista&quot;,
+        &quot;city&quot;: &quot;New Maurice&quot;,
+        &quot;country&quot;: &quot;South Georgia and the South Sandwich Islands&quot;,
+        &quot;zipCode&quot;: &quot;47599&quot;
+    }
+}&#39;
+    </div>
+

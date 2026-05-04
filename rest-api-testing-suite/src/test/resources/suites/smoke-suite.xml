@@ -1,0 +1,68 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Smoke Suite"
+       verbose="2"
+       parallel="tests"
+       thread-count="4"
+       data-provider-thread-count="8">
+
+    <listeners>
+        <listener class-name="com.api.framework.listener.TestListener"/>
+        <listener class-name="com.api.framework.retry.RetryTransformer"/>
+    </listeners>
+
+    <!-- ── DEV / US / English / Standard / Bearer ────────────────────────── -->
+    <test name="DEV-US-UserManagement-Smoke" parallel="methods" thread-count="4">
+        <parameter name="env"      value="dev"/>
+        <parameter name="region"   value="us"/>
+        <parameter name="domain"   value="user-management"/>
+        <parameter name="language" value="en"/>
+        <parameter name="userType" value="standard"/>
+        <parameter name="authType" value="bearer_jwt"/>
+        <classes>
+            <class name="com.api.tests.users.UserManagementTests">
+                <methods>
+                    <include name="createUser_shouldReturn201"/>
+                    <include name="getUserById_shouldReturn200"/>
+                    <include name="getUserById_notFound_shouldReturn404"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- ── DEV / EU / French / Admin / OAuth2 ────────────────────────────── -->
+    <test name="DEV-EU-ProductCatalog-Smoke" parallel="methods" thread-count="4">
+        <parameter name="env"      value="dev"/>
+        <parameter name="region"   value="eu"/>
+        <parameter name="domain"   value="product-catalog"/>
+        <parameter name="language" value="fr"/>
+        <parameter name="userType" value="admin"/>
+        <parameter name="authType" value="oauth2_client_credentials"/>
+        <classes>
+            <class name="com.api.tests.products.ProductCatalogTests">
+                <methods>
+                    <include name="listProducts_shouldReturn200WithPaginatedData"/>
+                    <include name="createProduct_asAdmin_shouldReturn201"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- ── STAGING / APAC / Order / B2B ──────────────────────────────────── -->
+    <test name="STAGING-APAC-OrderManagement-Smoke">
+        <parameter name="env"      value="staging"/>
+        <parameter name="region"   value="apac"/>
+        <parameter name="domain"   value="order-management"/>
+        <parameter name="language" value="ja"/>
+        <parameter name="userType" value="b2b_partner"/>
+        <parameter name="authType" value="api_key_header"/>
+        <classes>
+            <class name="com.api.tests.orders.OrderManagementTests">
+                <methods>
+                    <include name="createOrder_shouldReturn201"/>
+                    <include name="createBulkOrder_b2bPartner_shouldReturn201"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

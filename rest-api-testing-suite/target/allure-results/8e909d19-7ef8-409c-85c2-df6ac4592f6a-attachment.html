@@ -1,0 +1,31 @@
+<div>PATCH to https://orders-dev.us.example.com/v1/orders/order-001/status</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;status&quot;: &quot;CONFIRMED&quot;
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-admin-placeholder</div>
+            <div>X-User-Type: admin</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: d068555a-ce2e-4f96-a4db-1beeb52f9451</div>
+            <div>X-Correlation-Id: cc6b69ce-e4e6-4509-bb0e-cb51b2cd8efb</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X PATCH &#39;https://orders-dev.us.example.com/v1/orders/order-001/status&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-admin-placeholder&#39; -H &#39;X-User-Type: admin&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: d068555a-ce2e-4f96-a4db-1beeb52f9451&#39; -H &#39;X-Correlation-Id: cc6b69ce-e4e6-4509-bb0e-cb51b2cd8efb&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;status&quot;: &quot;CONFIRMED&quot;
+}&#39;
+    </div>
+

@@ -1,0 +1,55 @@
+<div>POST to https://api-dev.eu.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Leigh&quot;,
+    &quot;lastName&quot;: &quot;Shields&quot;,
+    &quot;email&quot;: &quot;octavia.boyer@gmail.com&quot;,
+    &quot;phone&quot;: &quot;330-928-3937 x7153&quot;,
+    &quot;username&quot;: &quot;antoine.beer&quot;,
+    &quot;password&quot;: &quot;@C1#dg#FU&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;48354 Francisco Views&quot;,
+        &quot;city&quot;: &quot;Coleberg&quot;,
+        &quot;country&quot;: &quot;Netherlands Antilles&quot;,
+        &quot;zipCode&quot;: &quot;52734&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer null</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: eu</div>
+            <div>X-Request-Id: 541ba37e-48be-420c-a925-165bb428cb34</div>
+            <div>X-Correlation-Id: 21d9228f-d4ef-4aba-8bb8-4c98ccd4eb48</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://api-dev.eu.example.com/v1/users&#39; -H &#39;Authorization: Bearer null&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: eu&#39; -H &#39;X-Request-Id: 541ba37e-48be-420c-a925-165bb428cb34&#39; -H &#39;X-Correlation-Id: 21d9228f-d4ef-4aba-8bb8-4c98ccd4eb48&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Leigh&quot;,
+    &quot;lastName&quot;: &quot;Shields&quot;,
+    &quot;email&quot;: &quot;octavia.boyer@gmail.com&quot;,
+    &quot;phone&quot;: &quot;330-928-3937 x7153&quot;,
+    &quot;username&quot;: &quot;antoine.beer&quot;,
+    &quot;password&quot;: &quot;@C1#dg#FU&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;48354 Francisco Views&quot;,
+        &quot;city&quot;: &quot;Coleberg&quot;,
+        &quot;country&quot;: &quot;Netherlands Antilles&quot;,
+        &quot;zipCode&quot;: &quot;52734&quot;
+    }
+}&#39;
+    </div>
+

@@ -1,0 +1,55 @@
+<div>GET to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Dick&quot;,
+    &quot;lastName&quot;: &quot;Bins&quot;,
+    &quot;email&quot;: &quot;lorita.dubuque@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;(832) 803-4604 x1916&quot;,
+    &quot;username&quot;: &quot;joan.morissette&quot;,
+    &quot;password&quot;: &quot;Arcf1PH6Un$6&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;6050 Fermina Islands&quot;,
+        &quot;city&quot;: &quot;West Ferdinandfurt&quot;,
+        &quot;country&quot;: &quot;Martinique&quot;,
+        &quot;zipCode&quot;: &quot;03845&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: a67e3091-a6ff-4a32-a0b5-4986b85c9ae7</div>
+            <div>X-Correlation-Id: 74295ebb-54c6-4311-8d29-8ceaaceda7d6</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X GET &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: a67e3091-a6ff-4a32-a0b5-4986b85c9ae7&#39; -H &#39;X-Correlation-Id: 74295ebb-54c6-4311-8d29-8ceaaceda7d6&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Dick&quot;,
+    &quot;lastName&quot;: &quot;Bins&quot;,
+    &quot;email&quot;: &quot;lorita.dubuque@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;(832) 803-4604 x1916&quot;,
+    &quot;username&quot;: &quot;joan.morissette&quot;,
+    &quot;password&quot;: &quot;Arcf1PH6Un$6&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;6050 Fermina Islands&quot;,
+        &quot;city&quot;: &quot;West Ferdinandfurt&quot;,
+        &quot;country&quot;: &quot;Martinique&quot;,
+        &quot;zipCode&quot;: &quot;03845&quot;
+    }
+}&#39;
+    </div>
+

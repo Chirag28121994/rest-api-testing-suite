@@ -1,0 +1,1 @@
+CreateUserRequest(firstName=Hiram, lastName=Oberbrunner, email=jordon.walker@hotmail.com, phone=305-501-3350 x5323, username=aleisha.hauck, password=CuC6eckpXBn4PG, role=USER, address=CreateUserRequest.Address(street=8322 Chang Dale, city=Rauborough, country=Paraguay, zipCode=23206))

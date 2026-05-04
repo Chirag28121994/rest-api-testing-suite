@@ -1,0 +1,42 @@
+# config/staging-eu.yaml
+# Configuration for STAGING environment, EU region
+
+defaultBaseUrl: "https://api-staging.eu.example.com"
+
+domains:
+  user-management:  "https://users-staging.eu.example.com"
+  product-catalog:  "https://products-staging.eu.example.com"
+  order-management: "https://orders-staging.eu.example.com"
+  payment:          "https://payments-staging.eu.example.com"
+
+auth:
+  tokenUrl:         "https://auth-staging.eu.example.com/oauth2/token"
+  apiKeyHeaderName: "X-API-Key"
+  apiKeyQueryParam: "api_key"
+
+timeouts:
+  connectionMs: 10000
+  readMs:       45000
+
+credentials:
+  bearer_jwt:
+    standard:
+      token: "staging-eu-standard-bearer-placeholder"
+    admin:
+      token: "staging-eu-admin-bearer-placeholder"
+    premium:
+      token: "staging-eu-premium-bearer-placeholder"
+
+  oauth2_client_credentials:
+    internal_service:
+      clientId:     "svc-client-staging-eu"
+      clientSecret: "svc-secret-staging-eu-change-me"
+
+  api_key_header:
+    b2b_partner:
+      apiKey: "api-key-staging-eu-b2b-change-me"
+
+  basic:
+    admin:
+      username: "admin-staging-eu@example.com"
+      password: "admin-staging-eu-password"

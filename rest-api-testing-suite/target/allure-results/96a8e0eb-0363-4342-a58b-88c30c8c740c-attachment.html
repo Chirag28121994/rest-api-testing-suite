@@ -1,0 +1,55 @@
+<div>GET to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Howard&quot;,
+    &quot;lastName&quot;: &quot;Tromp&quot;,
+    &quot;email&quot;: &quot;earnest.goyette@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;701-203-0200&quot;,
+    &quot;username&quot;: &quot;tesha.balistreri&quot;,
+    &quot;password&quot;: &quot;Zg%ny726WT0@0Myd4&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;87269 Herman Common&quot;,
+        &quot;city&quot;: &quot;Valentineside&quot;,
+        &quot;country&quot;: &quot;Myanmar&quot;,
+        &quot;zipCode&quot;: &quot;22539-8353&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 4eb33bf1-7787-4f25-8857-664bc6ac50cd</div>
+            <div>X-Correlation-Id: 594c182a-c1f0-4954-8280-cec7ed927511</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X GET &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 4eb33bf1-7787-4f25-8857-664bc6ac50cd&#39; -H &#39;X-Correlation-Id: 594c182a-c1f0-4954-8280-cec7ed927511&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Howard&quot;,
+    &quot;lastName&quot;: &quot;Tromp&quot;,
+    &quot;email&quot;: &quot;earnest.goyette@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;701-203-0200&quot;,
+    &quot;username&quot;: &quot;tesha.balistreri&quot;,
+    &quot;password&quot;: &quot;Zg%ny726WT0@0Myd4&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;87269 Herman Common&quot;,
+        &quot;city&quot;: &quot;Valentineside&quot;,
+        &quot;country&quot;: &quot;Myanmar&quot;,
+        &quot;zipCode&quot;: &quot;22539-8353&quot;
+    }
+}&#39;
+    </div>
+

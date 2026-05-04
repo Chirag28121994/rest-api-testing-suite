@@ -1,0 +1,55 @@
+<div>POST to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Dolly&quot;,
+    &quot;lastName&quot;: &quot;Beier&quot;,
+    &quot;email&quot;: &quot;wilber.mcdermott@gmail.com&quot;,
+    &quot;phone&quot;: &quot;405-682-4800 x8748&quot;,
+    &quot;username&quot;: &quot;josephina.bergnaum&quot;,
+    &quot;password&quot;: &quot;H4N7UE@6&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;177 Shanahan Lodge&quot;,
+        &quot;city&quot;: &quot;South Coleneberg&quot;,
+        &quot;country&quot;: &quot;Sierra Leone&quot;,
+        &quot;zipCode&quot;: &quot;59069-9392&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-premium-placeholder</div>
+            <div>X-User-Type: premium</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 366ff3c4-1dce-4956-affb-2b2657ce0533</div>
+            <div>X-Correlation-Id: cffffc8f-6e41-48b7-afe5-349e81ae3d5b</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-premium-placeholder&#39; -H &#39;X-User-Type: premium&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 366ff3c4-1dce-4956-affb-2b2657ce0533&#39; -H &#39;X-Correlation-Id: cffffc8f-6e41-48b7-afe5-349e81ae3d5b&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Dolly&quot;,
+    &quot;lastName&quot;: &quot;Beier&quot;,
+    &quot;email&quot;: &quot;wilber.mcdermott@gmail.com&quot;,
+    &quot;phone&quot;: &quot;405-682-4800 x8748&quot;,
+    &quot;username&quot;: &quot;josephina.bergnaum&quot;,
+    &quot;password&quot;: &quot;H4N7UE@6&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;177 Shanahan Lodge&quot;,
+        &quot;city&quot;: &quot;South Coleneberg&quot;,
+        &quot;country&quot;: &quot;Sierra Leone&quot;,
+        &quot;zipCode&quot;: &quot;59069-9392&quot;
+    }
+}&#39;
+    </div>
+

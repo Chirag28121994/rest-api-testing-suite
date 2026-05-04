@@ -1,0 +1,55 @@
+<div>POST to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Gaston&quot;,
+    &quot;lastName&quot;: &quot;Morar&quot;,
+    &quot;email&quot;: &quot;isaiah.pagac@yahoo.com&quot;,
+    &quot;phone&quot;: &quot;770.443.5938 x1981&quot;,
+    &quot;username&quot;: &quot;omar.parisian&quot;,
+    &quot;password&quot;: &quot;98yb0^@8USp&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;398 Maggio Hills&quot;,
+        &quot;city&quot;: &quot;North Arlen&quot;,
+        &quot;country&quot;: &quot;Holy See (Vatican City State)&quot;,
+        &quot;zipCode&quot;: &quot;59330&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-admin-placeholder</div>
+            <div>X-User-Type: admin</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 42020f56-7e3a-45d6-ab8c-7883ab52f177</div>
+            <div>X-Correlation-Id: 522992c6-76c4-431d-bfe6-6af86c99e4a5</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-admin-placeholder&#39; -H &#39;X-User-Type: admin&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 42020f56-7e3a-45d6-ab8c-7883ab52f177&#39; -H &#39;X-Correlation-Id: 522992c6-76c4-431d-bfe6-6af86c99e4a5&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Gaston&quot;,
+    &quot;lastName&quot;: &quot;Morar&quot;,
+    &quot;email&quot;: &quot;isaiah.pagac@yahoo.com&quot;,
+    &quot;phone&quot;: &quot;770.443.5938 x1981&quot;,
+    &quot;username&quot;: &quot;omar.parisian&quot;,
+    &quot;password&quot;: &quot;98yb0^@8USp&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;398 Maggio Hills&quot;,
+        &quot;city&quot;: &quot;North Arlen&quot;,
+        &quot;country&quot;: &quot;Holy See (Vatican City State)&quot;,
+        &quot;zipCode&quot;: &quot;59330&quot;
+    }
+}&#39;
+    </div>
+

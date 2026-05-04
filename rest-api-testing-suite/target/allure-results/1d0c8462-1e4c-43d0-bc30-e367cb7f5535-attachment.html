@@ -1,0 +1,53 @@
+<div>POST to https://orders-dev.us.example.com/v1/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;customerId&quot;: &quot;b7a940bc-8dcc-4921-9902-a261371f72f7&quot;,
+    &quot;items&quot;: [
+        {
+            &quot;productId&quot;: &quot;prod-001&quot;,
+            &quot;quantity&quot;: 2
+        },
+        {
+            &quot;productId&quot;: &quot;prod-002&quot;,
+            &quot;quantity&quot;: 1
+        }
+    ],
+    &quot;shippingAddress&quot;: &quot;494 Harriette Mission, South Quincychester, Guam&quot;
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 6abbe514-5388-4481-b769-75e16d7b4034</div>
+            <div>X-Correlation-Id: a66fa73d-e7ec-4a50-93d0-0b8ffe412002</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://orders-dev.us.example.com/v1/orders&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 6abbe514-5388-4481-b769-75e16d7b4034&#39; -H &#39;X-Correlation-Id: a66fa73d-e7ec-4a50-93d0-0b8ffe412002&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;customerId&quot;: &quot;b7a940bc-8dcc-4921-9902-a261371f72f7&quot;,
+    &quot;items&quot;: [
+        {
+            &quot;productId&quot;: &quot;prod-001&quot;,
+            &quot;quantity&quot;: 2
+        },
+        {
+            &quot;productId&quot;: &quot;prod-002&quot;,
+            &quot;quantity&quot;: 1
+        }
+    ],
+    &quot;shippingAddress&quot;: &quot;494 Harriette Mission, South Quincychester, Guam&quot;
+}&#39;
+    </div>
+

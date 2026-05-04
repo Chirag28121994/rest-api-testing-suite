@@ -1,0 +1,140 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Regression Suite"
+       verbose="1"
+       parallel="tests"
+       thread-count="1"
+       data-provider-thread-count="1">
+
+    <listeners>
+        <listener class-name="com.api.framework.listener.TestListener"/>
+        <listener class-name="com.api.framework.retry.RetryTransformer"/>
+    </listeners>
+
+    <!-- ═══════════════════════════════════════════════════
+         USER MANAGEMENT – full matrix
+         ═══════════════════════════════════════════════════ -->
+
+    <test name="Users-MultiRegion" parallel="methods" thread-count="1">
+        <parameter name="env"      value="dev"/>
+        <parameter name="domain"   value="user-management"/>
+        <parameter name="language" value="en"/>
+        <parameter name="userType" value="standard"/>
+        <parameter name="authType" value="bearer_jwt"/>
+        <classes>
+            <class name="com.api.tests.users.UserManagementTests">
+                <methods>
+                    <include name="createUser_allRegions"/>
+                    <include name="listUsers_allLanguages"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Users-MultiAuth" parallel="methods" thread-count="1">
+        <parameter name="env"      value="dev"/>
+        <parameter name="region"   value="us"/>
+        <parameter name="domain"   value="user-management"/>
+        <parameter name="language" value="en"/>
+        <classes>
+            <class name="com.api.tests.users.UserManagementTests">
+                <methods>
+                    <include name="listUsers_allAuthTypes"/>
+                    <include name="createUser_readOnlyUser_shouldReturn403"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Users-CRUD-Admin" parallel="methods" thread-count="1">
+        <parameter name="env"      value="dev"/>
+        <parameter name="region"   value="us"/>
+        <parameter name="domain"   value="user-management"/>
+        <parameter name="language" value="en"/>
+        <parameter name="userType" value="admin"/>
+        <parameter name="authType" value="bearer_jwt"/>
+        <classes>
+            <class name="com.api.tests.users.UserManagementTests">
+                <methods>
+                    <include name="createUser_shouldReturn201"/>
+                    <include name="getUserById_shouldReturn200"/>
+                    <include name="updateUser_shouldReturn200"/>
+                    <include name="deleteUser_asAdmin_shouldReturn204"/>
+                    <include name="getUserById_notFound_shouldReturn404"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Users-VirtualThreads" parallel="none">
+        <parameter name="env"      value="dev"/>
+        <parameter name="region"   value="us"/>
+        <parameter name="domain"   value="user-management"/>
+        <parameter name="language" value="en"/>
+        <parameter name="userType" value="standard"/>
+        <parameter name="authType" value="bearer_jwt"/>
+        <classes>
+            <class name="com.api.tests.users.UserManagementTests">
+                <methods>
+                    <include name="createUsers_concurrent_virtualThreads"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Users-FullMatrix" parallel="methods" thread-count="1">
+        <classes>
+            <class name="com.api.tests.users.UserManagementTests">
+                <methods>
+                    <include name="listUsers_fullMatrix"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- ═══════════════════════════════════════════════════
+         PRODUCT CATALOG
+         ═══════════════════════════════════════════════════ -->
+
+    <test name="Products-Smoke-MultiRegion" parallel="methods" thread-count="1">
+        <parameter name="env"      value="dev"/>
+        <parameter name="domain"   value="product-catalog"/>
+        <parameter name="language" value="en"/>
+        <parameter name="userType" value="admin"/>
+        <parameter name="authType" value="bearer_jwt"/>
+        <classes>
+            <class name="com.api.tests.products.ProductCatalogTests">
+                <methods>
+                    <include name="listProducts_smokeMatrix"/>
+                    <include name="listProducts_shouldReturn200WithPaginatedData"/>
+                    <include name="createProduct_asAdmin_shouldReturn201"/>
+                    <include name="createProduct_asStandardUser_shouldReturn403"/>
+                    <include name="searchProducts_byKeyword_shouldReturn200"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- ═══════════════════════════════════════════════════
+         ORDER MANAGEMENT
+         ═══════════════════════════════════════════════════ -->
+
+    <test name="Orders-MultiRegion" parallel="methods" thread-count="1">
+        <parameter name="env"      value="dev"/>
+        <parameter name="domain"   value="order-management"/>
+        <parameter name="language" value="en"/>
+        <parameter name="userType" value="standard"/>
+        <parameter name="authType" value="bearer_jwt"/>
+        <classes>
+            <class name="com.api.tests.orders.OrderManagementTests">
+                <methods>
+                    <include name="listOrders_allRegions"/>
+                    <include name="createOrder_shouldReturn201"/>
+                    <include name="createBulkOrder_b2bPartner_shouldReturn201"/>
+                    <include name="createOrder_guestUser_shouldReturn401"/>
+                    <include name="updateOrderStatus_shouldReturn200"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

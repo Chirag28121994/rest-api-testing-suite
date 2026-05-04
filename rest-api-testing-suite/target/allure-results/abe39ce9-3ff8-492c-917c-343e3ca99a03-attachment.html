@@ -1,0 +1,55 @@
+<div>GET to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Rafael&quot;,
+    &quot;lastName&quot;: &quot;Friesen&quot;,
+    &quot;email&quot;: &quot;jaime.gerhold@gmail.com&quot;,
+    &quot;phone&quot;: &quot;256.248.8392 x5511&quot;,
+    &quot;username&quot;: &quot;melia.mckenzie&quot;,
+    &quot;password&quot;: &quot;Q232LbPsB8@UkKV&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;96746 Reatha Terrace&quot;,
+        &quot;city&quot;: &quot;Haleymouth&quot;,
+        &quot;country&quot;: &quot;Haiti&quot;,
+        &quot;zipCode&quot;: &quot;58822-0359&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 8d3ea756-e97d-4ee5-9d6a-3185d07c0ecc</div>
+            <div>X-Correlation-Id: 9c00b5da-de64-4d4e-8423-069cfba95a61</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X GET &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 8d3ea756-e97d-4ee5-9d6a-3185d07c0ecc&#39; -H &#39;X-Correlation-Id: 9c00b5da-de64-4d4e-8423-069cfba95a61&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Rafael&quot;,
+    &quot;lastName&quot;: &quot;Friesen&quot;,
+    &quot;email&quot;: &quot;jaime.gerhold@gmail.com&quot;,
+    &quot;phone&quot;: &quot;256.248.8392 x5511&quot;,
+    &quot;username&quot;: &quot;melia.mckenzie&quot;,
+    &quot;password&quot;: &quot;Q232LbPsB8@UkKV&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;96746 Reatha Terrace&quot;,
+        &quot;city&quot;: &quot;Haleymouth&quot;,
+        &quot;country&quot;: &quot;Haiti&quot;,
+        &quot;zipCode&quot;: &quot;58822-0359&quot;
+    }
+}&#39;
+    </div>
+

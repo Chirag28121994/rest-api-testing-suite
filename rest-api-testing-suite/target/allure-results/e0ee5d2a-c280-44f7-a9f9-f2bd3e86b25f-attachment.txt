@@ -1,0 +1,1 @@
+CreateUserRequest(firstName=Robbi, lastName=Klocko, email=chanell.kunze@hotmail.com, phone=229-708-6451, username=ignacio.blanda, password=Y@Vj%9O7e*bh^, role=USER, address=CreateUserRequest.Address(street=75954 Patsy Vista, city=New Maurice, country=South Georgia and the South Sandwich Islands, zipCode=47599))

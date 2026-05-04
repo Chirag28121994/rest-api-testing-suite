@@ -1,0 +1,55 @@
+<div>GET to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Leanora&quot;,
+    &quot;lastName&quot;: &quot;Schmidt&quot;,
+    &quot;email&quot;: &quot;kala.west@gmail.com&quot;,
+    &quot;phone&quot;: &quot;908.909.3472 x9822&quot;,
+    &quot;username&quot;: &quot;otha.howell&quot;,
+    &quot;password&quot;: &quot;&amp;4OS@UAS5Cq#^2dMPL&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;8815 Piedad Highway&quot;,
+        &quot;city&quot;: &quot;Greggstad&quot;,
+        &quot;country&quot;: &quot;Christmas Island&quot;,
+        &quot;zipCode&quot;: &quot;43965-2668&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: eafed5bc-55c1-498c-8ce6-46fbabadec28</div>
+            <div>X-Correlation-Id: 594c182a-c1f0-4954-8280-cec7ed927511</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X GET &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: eafed5bc-55c1-498c-8ce6-46fbabadec28&#39; -H &#39;X-Correlation-Id: 594c182a-c1f0-4954-8280-cec7ed927511&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Leanora&quot;,
+    &quot;lastName&quot;: &quot;Schmidt&quot;,
+    &quot;email&quot;: &quot;kala.west@gmail.com&quot;,
+    &quot;phone&quot;: &quot;908.909.3472 x9822&quot;,
+    &quot;username&quot;: &quot;otha.howell&quot;,
+    &quot;password&quot;: &quot;&amp;4OS@UAS5Cq#^2dMPL&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;8815 Piedad Highway&quot;,
+        &quot;city&quot;: &quot;Greggstad&quot;,
+        &quot;country&quot;: &quot;Christmas Island&quot;,
+        &quot;zipCode&quot;: &quot;43965-2668&quot;
+    }
+}&#39;
+    </div>
+

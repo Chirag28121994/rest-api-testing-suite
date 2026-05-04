@@ -1,0 +1,55 @@
+<div>POST to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Chi&quot;,
+    &quot;lastName&quot;: &quot;Nader&quot;,
+    &quot;email&quot;: &quot;shavonda.dickens@gmail.com&quot;,
+    &quot;phone&quot;: &quot;1-724-307-0845 x2472&quot;,
+    &quot;username&quot;: &quot;lynn.ohara&quot;,
+    &quot;password&quot;: &quot;N2GD^!*X7&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;501 Klocko Gardens&quot;,
+        &quot;city&quot;: &quot;East Burtonmouth&quot;,
+        &quot;country&quot;: &quot;Cook Islands&quot;,
+        &quot;zipCode&quot;: &quot;54498&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 4ec71fb2-c4d8-43e7-92da-9e0e1d715a0f</div>
+            <div>X-Correlation-Id: c4438b28-fa88-4b8a-9262-5f6cd9c47413</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 4ec71fb2-c4d8-43e7-92da-9e0e1d715a0f&#39; -H &#39;X-Correlation-Id: c4438b28-fa88-4b8a-9262-5f6cd9c47413&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Chi&quot;,
+    &quot;lastName&quot;: &quot;Nader&quot;,
+    &quot;email&quot;: &quot;shavonda.dickens@gmail.com&quot;,
+    &quot;phone&quot;: &quot;1-724-307-0845 x2472&quot;,
+    &quot;username&quot;: &quot;lynn.ohara&quot;,
+    &quot;password&quot;: &quot;N2GD^!*X7&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;501 Klocko Gardens&quot;,
+        &quot;city&quot;: &quot;East Burtonmouth&quot;,
+        &quot;country&quot;: &quot;Cook Islands&quot;,
+        &quot;zipCode&quot;: &quot;54498&quot;
+    }
+}&#39;
+    </div>
+

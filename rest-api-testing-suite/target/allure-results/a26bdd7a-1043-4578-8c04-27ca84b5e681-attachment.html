@@ -1,0 +1,55 @@
+<div>POST to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Beau&quot;,
+    &quot;lastName&quot;: &quot;Effertz&quot;,
+    &quot;email&quot;: &quot;sylvester.kautzer@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;973-848-7428 x5316&quot;,
+    &quot;username&quot;: &quot;ngoc.luettgen&quot;,
+    &quot;password&quot;: &quot;ObpMjm0lX58vmUgZeTl&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;97215 Cristobal Burg&quot;,
+        &quot;city&quot;: &quot;Sharanfort&quot;,
+        &quot;country&quot;: &quot;Republic of Korea&quot;,
+        &quot;zipCode&quot;: &quot;77387-1535&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-readonly-placeholder</div>
+            <div>X-User-Type: read_only</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 0c1fccf6-86bb-4d36-9ca9-e165d30542c9</div>
+            <div>X-Correlation-Id: f99c9487-d190-4fb9-9d03-2fe5b5b9666e</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-readonly-placeholder&#39; -H &#39;X-User-Type: read_only&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 0c1fccf6-86bb-4d36-9ca9-e165d30542c9&#39; -H &#39;X-Correlation-Id: f99c9487-d190-4fb9-9d03-2fe5b5b9666e&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Beau&quot;,
+    &quot;lastName&quot;: &quot;Effertz&quot;,
+    &quot;email&quot;: &quot;sylvester.kautzer@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;973-848-7428 x5316&quot;,
+    &quot;username&quot;: &quot;ngoc.luettgen&quot;,
+    &quot;password&quot;: &quot;ObpMjm0lX58vmUgZeTl&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;97215 Cristobal Burg&quot;,
+        &quot;city&quot;: &quot;Sharanfort&quot;,
+        &quot;country&quot;: &quot;Republic of Korea&quot;,
+        &quot;zipCode&quot;: &quot;77387-1535&quot;
+    }
+}&#39;
+    </div>
+

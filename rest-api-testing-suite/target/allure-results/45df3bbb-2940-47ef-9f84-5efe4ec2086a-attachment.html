@@ -1,0 +1,55 @@
+<div>PUT to https://users-dev.us.example.com/v1/users/test-user-001</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Bridgette&quot;,
+    &quot;lastName&quot;: &quot;Lindgren&quot;,
+    &quot;email&quot;: &quot;joaquina.schroeder@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;830.605.4822&quot;,
+    &quot;username&quot;: &quot;zita.pollich&quot;,
+    &quot;password&quot;: &quot;m9Hc68c1Ak*bUJJ460&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;054 Lewis Pass&quot;,
+        &quot;city&quot;: &quot;Kosschester&quot;,
+        &quot;country&quot;: &quot;Greenland&quot;,
+        &quot;zipCode&quot;: &quot;89386&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-admin-placeholder</div>
+            <div>X-User-Type: admin</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: f9853fd0-e846-45dc-bbfc-9c86964afeff</div>
+            <div>X-Correlation-Id: c892333f-7509-40b1-894a-8ee71aaa428c</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X PUT &#39;https://users-dev.us.example.com/v1/users/test-user-001&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-admin-placeholder&#39; -H &#39;X-User-Type: admin&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: f9853fd0-e846-45dc-bbfc-9c86964afeff&#39; -H &#39;X-Correlation-Id: c892333f-7509-40b1-894a-8ee71aaa428c&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Bridgette&quot;,
+    &quot;lastName&quot;: &quot;Lindgren&quot;,
+    &quot;email&quot;: &quot;joaquina.schroeder@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;830.605.4822&quot;,
+    &quot;username&quot;: &quot;zita.pollich&quot;,
+    &quot;password&quot;: &quot;m9Hc68c1Ak*bUJJ460&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;054 Lewis Pass&quot;,
+        &quot;city&quot;: &quot;Kosschester&quot;,
+        &quot;country&quot;: &quot;Greenland&quot;,
+        &quot;zipCode&quot;: &quot;89386&quot;
+    }
+}&#39;
+    </div>
+

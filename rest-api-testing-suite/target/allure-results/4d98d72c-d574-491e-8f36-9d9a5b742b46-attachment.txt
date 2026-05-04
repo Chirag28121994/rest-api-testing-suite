@@ -1,0 +1,1 @@
+CreateUserRequest(firstName=Chelsey, lastName=Zboncak, email=teodoro.schowalter@hotmail.com, phone=651-213-3422 x1529, username=ross.walsh, password=bc6%hc$f&E%, role=USER, address=CreateUserRequest.Address(street=6010 Temika Brooks, city=East Denny, country=Guinea-Bissau, zipCode=14026))

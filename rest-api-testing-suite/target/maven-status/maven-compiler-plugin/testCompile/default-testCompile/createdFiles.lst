@@ -1,0 +1,16 @@
+com\api\tests\orders\OrderManagementTests$StatusUpdate.class
+com\api\tests\users\UserResponse.class
+com\api\tests\orders\OrderManagementTests$OrderRequest.class
+com\api\tests\users\UserManagementTests.class
+com\api\tests\products\ProductCatalogTests$ProductRequest$ProductRequestBuilder.class
+com\api\tests\users\CreateUserRequest$Address$AddressBuilder.class
+com\api\tests\users\CreateUserRequest.class
+com\api\tests\orders\OrderManagementTests$OrderRequest$OrderItem.class
+com\api\tests\products\ProductCatalogTests.class
+com\api\tests\products\ProductCatalogTests$ProductRequest.class
+com\api\tests\orders\OrderManagementTests$OrderRequest$OrderRequestBuilder.class
+com\api\tests\users\CreateUserRequest$CreateUserRequestBuilder.class
+com\api\tests\users\CreateUserRequest$Address.class
+com\api\tests\orders\OrderManagementTests$OrderRequest$OrderItem$OrderItemBuilder.class
+com\api\tests\BaseTest.class
+com\api\tests\orders\OrderManagementTests.class

@@ -1,0 +1,1 @@
+CreateUserRequest(firstName=Wilbert, lastName=Crona, email=toby.wuckert@yahoo.com, phone=1-509-616-7658 x3219, username=brendon.gislason, password=LUUTEh0o, role=USER, address=CreateUserRequest.Address(street=374 George Ports, city=East Dorothaville, country=Macedonia, zipCode=86737-2443))

@@ -1,0 +1,55 @@
+<div>POST to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Cleo&quot;,
+    &quot;lastName&quot;: &quot;Ebert&quot;,
+    &quot;email&quot;: &quot;chung.goldner@yahoo.com&quot;,
+    &quot;phone&quot;: &quot;571.563.3296 x9458&quot;,
+    &quot;username&quot;: &quot;gracia.erdman&quot;,
+    &quot;password&quot;: &quot;Jp*3beE6LNrrE6S&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;94406 Carl Manor&quot;,
+        &quot;city&quot;: &quot;West Zachariahville&quot;,
+        &quot;country&quot;: &quot;Chile&quot;,
+        &quot;zipCode&quot;: &quot;99695-4452&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 9be69f69-c5a9-4f54-b3ee-cf6ffb10d761</div>
+            <div>X-Correlation-Id: 15f2bde9-3716-4088-9217-3097fd4048ab</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 9be69f69-c5a9-4f54-b3ee-cf6ffb10d761&#39; -H &#39;X-Correlation-Id: 15f2bde9-3716-4088-9217-3097fd4048ab&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Cleo&quot;,
+    &quot;lastName&quot;: &quot;Ebert&quot;,
+    &quot;email&quot;: &quot;chung.goldner@yahoo.com&quot;,
+    &quot;phone&quot;: &quot;571.563.3296 x9458&quot;,
+    &quot;username&quot;: &quot;gracia.erdman&quot;,
+    &quot;password&quot;: &quot;Jp*3beE6LNrrE6S&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;94406 Carl Manor&quot;,
+        &quot;city&quot;: &quot;West Zachariahville&quot;,
+        &quot;country&quot;: &quot;Chile&quot;,
+        &quot;zipCode&quot;: &quot;99695-4452&quot;
+    }
+}&#39;
+    </div>
+

@@ -1,0 +1,55 @@
+<div>POST to https://api-dev.apac.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Florencio&quot;,
+    &quot;lastName&quot;: &quot;Lebsack&quot;,
+    &quot;email&quot;: &quot;jacki.oconner@gmail.com&quot;,
+    &quot;phone&quot;: &quot;206-830-9812&quot;,
+    &quot;username&quot;: &quot;precious.bode&quot;,
+    &quot;password&quot;: &quot;CGY1FKlYp6Z3eaHsduH&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;9513 Ledner Skyway&quot;,
+        &quot;city&quot;: &quot;Lake Lester&quot;,
+        &quot;country&quot;: &quot;Croatia&quot;,
+        &quot;zipCode&quot;: &quot;99961&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer null</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: apac</div>
+            <div>X-Request-Id: 6baee916-d067-45e1-b75a-ae12ce6c5717</div>
+            <div>X-Correlation-Id: a8777ca2-eb58-47c4-b070-ca138bb3acea</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://api-dev.apac.example.com/v1/users&#39; -H &#39;Authorization: Bearer null&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: apac&#39; -H &#39;X-Request-Id: 6baee916-d067-45e1-b75a-ae12ce6c5717&#39; -H &#39;X-Correlation-Id: a8777ca2-eb58-47c4-b070-ca138bb3acea&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Florencio&quot;,
+    &quot;lastName&quot;: &quot;Lebsack&quot;,
+    &quot;email&quot;: &quot;jacki.oconner@gmail.com&quot;,
+    &quot;phone&quot;: &quot;206-830-9812&quot;,
+    &quot;username&quot;: &quot;precious.bode&quot;,
+    &quot;password&quot;: &quot;CGY1FKlYp6Z3eaHsduH&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;9513 Ledner Skyway&quot;,
+        &quot;city&quot;: &quot;Lake Lester&quot;,
+        &quot;country&quot;: &quot;Croatia&quot;,
+        &quot;zipCode&quot;: &quot;99961&quot;
+    }
+}&#39;
+    </div>
+

@@ -1,0 +1,55 @@
+<div>GET to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Coleman&quot;,
+    &quot;lastName&quot;: &quot;Watsica&quot;,
+    &quot;email&quot;: &quot;raelene.hilpert@yahoo.com&quot;,
+    &quot;phone&quot;: &quot;947.972.1597 x5662&quot;,
+    &quot;username&quot;: &quot;viva.friesen&quot;,
+    &quot;password&quot;: &quot;!3NfwK$9w%DG&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;5210 Mendy Mills&quot;,
+        &quot;city&quot;: &quot;Prosaccomouth&quot;,
+        &quot;country&quot;: &quot;Poland&quot;,
+        &quot;zipCode&quot;: &quot;59465&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 7089d7e6-2a7c-4619-9d8a-5cd50b63d56b</div>
+            <div>X-Correlation-Id: 813f49f6-0333-423d-adc5-80c4544770ac</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X GET &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 7089d7e6-2a7c-4619-9d8a-5cd50b63d56b&#39; -H &#39;X-Correlation-Id: 813f49f6-0333-423d-adc5-80c4544770ac&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Coleman&quot;,
+    &quot;lastName&quot;: &quot;Watsica&quot;,
+    &quot;email&quot;: &quot;raelene.hilpert@yahoo.com&quot;,
+    &quot;phone&quot;: &quot;947.972.1597 x5662&quot;,
+    &quot;username&quot;: &quot;viva.friesen&quot;,
+    &quot;password&quot;: &quot;!3NfwK$9w%DG&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;5210 Mendy Mills&quot;,
+        &quot;city&quot;: &quot;Prosaccomouth&quot;,
+        &quot;country&quot;: &quot;Poland&quot;,
+        &quot;zipCode&quot;: &quot;59465&quot;
+    }
+}&#39;
+    </div>
+

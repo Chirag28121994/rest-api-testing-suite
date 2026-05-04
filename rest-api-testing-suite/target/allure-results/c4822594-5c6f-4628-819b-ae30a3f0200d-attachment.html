@@ -1,0 +1,55 @@
+<div>POST to https://api-dev.eu.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Roosevelt&quot;,
+    &quot;lastName&quot;: &quot;Mayert&quot;,
+    &quot;email&quot;: &quot;clelia.koch@yahoo.com&quot;,
+    &quot;phone&quot;: &quot;520-815-1755 x1107&quot;,
+    &quot;username&quot;: &quot;margarito.rolfson&quot;,
+    &quot;password&quot;: &quot;XUCf7sJ9AUqTpBoYs9&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;90146 Zulauf Inlet&quot;,
+        &quot;city&quot;: &quot;Leontinetown&quot;,
+        &quot;country&quot;: &quot;Mongolia&quot;,
+        &quot;zipCode&quot;: &quot;46510&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer null</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: eu</div>
+            <div>X-Request-Id: 6ea72e7c-d188-4ac8-b1fd-ddec1980ee47</div>
+            <div>X-Correlation-Id: d8762504-c707-42f1-b3df-9ae8c92c4970</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://api-dev.eu.example.com/v1/users&#39; -H &#39;Authorization: Bearer null&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: eu&#39; -H &#39;X-Request-Id: 6ea72e7c-d188-4ac8-b1fd-ddec1980ee47&#39; -H &#39;X-Correlation-Id: d8762504-c707-42f1-b3df-9ae8c92c4970&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Roosevelt&quot;,
+    &quot;lastName&quot;: &quot;Mayert&quot;,
+    &quot;email&quot;: &quot;clelia.koch@yahoo.com&quot;,
+    &quot;phone&quot;: &quot;520-815-1755 x1107&quot;,
+    &quot;username&quot;: &quot;margarito.rolfson&quot;,
+    &quot;password&quot;: &quot;XUCf7sJ9AUqTpBoYs9&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;90146 Zulauf Inlet&quot;,
+        &quot;city&quot;: &quot;Leontinetown&quot;,
+        &quot;country&quot;: &quot;Mongolia&quot;,
+        &quot;zipCode&quot;: &quot;46510&quot;
+    }
+}&#39;
+    </div>
+

@@ -1,0 +1,55 @@
+<div>GET to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Lorean&quot;,
+    &quot;lastName&quot;: &quot;Skiles&quot;,
+    &quot;email&quot;: &quot;kent.ryan@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;704-720-3641 x3657&quot;,
+    &quot;username&quot;: &quot;aubrey.abshire&quot;,
+    &quot;password&quot;: &quot;@Y!yPJAL41&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;789 Seymour Via&quot;,
+        &quot;city&quot;: &quot;Lueilwitzchester&quot;,
+        &quot;country&quot;: &quot;United Kingdom&quot;,
+        &quot;zipCode&quot;: &quot;52112&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 4f794e78-fd9d-4378-99e6-3fb606660f9e</div>
+            <div>X-Correlation-Id: 9c00b5da-de64-4d4e-8423-069cfba95a61</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X GET &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 4f794e78-fd9d-4378-99e6-3fb606660f9e&#39; -H &#39;X-Correlation-Id: 9c00b5da-de64-4d4e-8423-069cfba95a61&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Lorean&quot;,
+    &quot;lastName&quot;: &quot;Skiles&quot;,
+    &quot;email&quot;: &quot;kent.ryan@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;704-720-3641 x3657&quot;,
+    &quot;username&quot;: &quot;aubrey.abshire&quot;,
+    &quot;password&quot;: &quot;@Y!yPJAL41&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;789 Seymour Via&quot;,
+        &quot;city&quot;: &quot;Lueilwitzchester&quot;,
+        &quot;country&quot;: &quot;United Kingdom&quot;,
+        &quot;zipCode&quot;: &quot;52112&quot;
+    }
+}&#39;
+    </div>
+

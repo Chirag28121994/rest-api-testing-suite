@@ -1,0 +1,55 @@
+<div>POST to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Jesse&quot;,
+    &quot;lastName&quot;: &quot;Wehner&quot;,
+    &quot;email&quot;: &quot;lorine.hoppe@yahoo.com&quot;,
+    &quot;phone&quot;: &quot;812-585-2049&quot;,
+    &quot;username&quot;: &quot;valentina.rutherford&quot;,
+    &quot;password&quot;: &quot;1I0^2!pWjUI3jq!iUcM&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;849 Lueilwitz Trace&quot;,
+        &quot;city&quot;: &quot;East Eugenio&quot;,
+        &quot;country&quot;: &quot;Russian Federation&quot;,
+        &quot;zipCode&quot;: &quot;16823-7855&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-readonly-placeholder</div>
+            <div>X-User-Type: read_only</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: c96990f5-8add-4f95-976d-10e7d2960aa3</div>
+            <div>X-Correlation-Id: 8079905e-6aff-4971-8a3c-0f34bc85993d</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-readonly-placeholder&#39; -H &#39;X-User-Type: read_only&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: c96990f5-8add-4f95-976d-10e7d2960aa3&#39; -H &#39;X-Correlation-Id: 8079905e-6aff-4971-8a3c-0f34bc85993d&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Jesse&quot;,
+    &quot;lastName&quot;: &quot;Wehner&quot;,
+    &quot;email&quot;: &quot;lorine.hoppe@yahoo.com&quot;,
+    &quot;phone&quot;: &quot;812-585-2049&quot;,
+    &quot;username&quot;: &quot;valentina.rutherford&quot;,
+    &quot;password&quot;: &quot;1I0^2!pWjUI3jq!iUcM&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;849 Lueilwitz Trace&quot;,
+        &quot;city&quot;: &quot;East Eugenio&quot;,
+        &quot;country&quot;: &quot;Russian Federation&quot;,
+        &quot;zipCode&quot;: &quot;16823-7855&quot;
+    }
+}&#39;
+    </div>
+

@@ -1,0 +1,1 @@
+com.api.framework.auth.AuthException: HMAC signing failed

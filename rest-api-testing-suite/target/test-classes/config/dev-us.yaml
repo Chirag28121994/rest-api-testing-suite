@@ -1,0 +1,67 @@
+# config/dev-us.yaml
+# Configuration for DEV environment, US region
+
+defaultBaseUrl: "https://api-dev.us.example.com"
+
+domains:
+  user-management:  "https://users-dev.us.example.com"
+  product-catalog:  "https://products-dev.us.example.com"
+  order-management: "https://orders-dev.us.example.com"
+  payment:          "https://payments-dev.us.example.com"
+  notification:     "https://notifications-dev.us.example.com"
+
+auth:
+  tokenUrl:          "https://auth-dev.us.example.com/oauth2/token"
+  apiKeyHeaderName:  "X-API-Key"
+  apiKeyQueryParam:  "api_key"
+
+timeouts:
+  connectionMs: 10000
+  readMs:       30000
+
+# credentials[authType][userType]
+credentials:
+  bearer_jwt:
+    standard:
+      token: "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder"
+    admin:
+      token: "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-admin-placeholder"
+    premium:
+      token: "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-premium-placeholder"
+    read_only:
+      token: "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-readonly-placeholder"
+
+  oauth2_client_credentials:
+    internal_service:
+      clientId:     "svc-client-dev-us"
+      clientSecret: "svc-secret-dev-us-change-me"
+    b2b_partner:
+      clientId:     "b2b-client-dev-us"
+      clientSecret: "b2b-secret-dev-us-change-me"
+
+  oauth2_auth_code:
+    standard:
+      token: "auth-code-token-dev-us-standard"
+
+  api_key_header:
+    b2b_partner:
+      apiKey: "api-key-dev-us-b2b-change-me"
+    standard:
+      apiKey: "api-key-dev-us-std-change-me"
+
+  api_key_query:
+    read_only:
+      apiKey: "api-key-query-dev-us-ro"
+
+  basic:
+    admin:
+      username: "admin-dev-us@example.com"
+      password: "admin-dev-us-password"
+    standard:
+      username: "user-dev-us@example.com"
+      password: "user-dev-us-password"
+
+  hmac:
+    internal_service:
+      keyId:  "hmac-key-dev-us-svc"
+      secret: "hmac-secret-dev-us-svc-change-me"

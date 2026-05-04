@@ -1,0 +1,55 @@
+<div>POST to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Jannette&quot;,
+    &quot;lastName&quot;: &quot;Schmeler&quot;,
+    &quot;email&quot;: &quot;clement.hettinger@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;(864) 646-6177 x9976&quot;,
+    &quot;username&quot;: &quot;stacy.murazik&quot;,
+    &quot;password&quot;: &quot;2z6uwjSF!YcNO*3uj&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;08223 Casper Lock&quot;,
+        &quot;city&quot;: &quot;Port Theronland&quot;,
+        &quot;country&quot;: &quot;Italy&quot;,
+        &quot;zipCode&quot;: &quot;59365-2197&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 266da89c-e806-46d4-a2f7-fb67f8a16814</div>
+            <div>X-Correlation-Id: 94505104-e133-45d7-9665-fb15e127d481</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 266da89c-e806-46d4-a2f7-fb67f8a16814&#39; -H &#39;X-Correlation-Id: 94505104-e133-45d7-9665-fb15e127d481&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Jannette&quot;,
+    &quot;lastName&quot;: &quot;Schmeler&quot;,
+    &quot;email&quot;: &quot;clement.hettinger@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;(864) 646-6177 x9976&quot;,
+    &quot;username&quot;: &quot;stacy.murazik&quot;,
+    &quot;password&quot;: &quot;2z6uwjSF!YcNO*3uj&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;08223 Casper Lock&quot;,
+        &quot;city&quot;: &quot;Port Theronland&quot;,
+        &quot;country&quot;: &quot;Italy&quot;,
+        &quot;zipCode&quot;: &quot;59365-2197&quot;
+    }
+}&#39;
+    </div>
+

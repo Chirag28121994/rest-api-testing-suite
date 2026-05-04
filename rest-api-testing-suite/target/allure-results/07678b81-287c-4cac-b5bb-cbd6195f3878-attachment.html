@@ -1,0 +1,55 @@
+<div>GET to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Rudy&quot;,
+    &quot;lastName&quot;: &quot;Ratke&quot;,
+    &quot;email&quot;: &quot;tiffiny.anderson@gmail.com&quot;,
+    &quot;phone&quot;: &quot;(701) 812-4006 x8844&quot;,
+    &quot;username&quot;: &quot;lee.bogisich&quot;,
+    &quot;password&quot;: &quot;bs@X&amp;9F$p0df%YE&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;34058 Mayert Trail&quot;,
+        &quot;city&quot;: &quot;New Maynardtown&quot;,
+        &quot;country&quot;: &quot;Barbados&quot;,
+        &quot;zipCode&quot;: &quot;08146&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 341e24c7-edc4-4de1-a8b9-ca8ba1aa0b1b</div>
+            <div>X-Correlation-Id: 74295ebb-54c6-4311-8d29-8ceaaceda7d6</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X GET &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 341e24c7-edc4-4de1-a8b9-ca8ba1aa0b1b&#39; -H &#39;X-Correlation-Id: 74295ebb-54c6-4311-8d29-8ceaaceda7d6&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Rudy&quot;,
+    &quot;lastName&quot;: &quot;Ratke&quot;,
+    &quot;email&quot;: &quot;tiffiny.anderson@gmail.com&quot;,
+    &quot;phone&quot;: &quot;(701) 812-4006 x8844&quot;,
+    &quot;username&quot;: &quot;lee.bogisich&quot;,
+    &quot;password&quot;: &quot;bs@X&amp;9F$p0df%YE&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;34058 Mayert Trail&quot;,
+        &quot;city&quot;: &quot;New Maynardtown&quot;,
+        &quot;country&quot;: &quot;Barbados&quot;,
+        &quot;zipCode&quot;: &quot;08146&quot;
+    }
+}&#39;
+    </div>
+

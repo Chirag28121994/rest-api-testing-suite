@@ -1,0 +1,55 @@
+<div>POST to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Vilma&quot;,
+    &quot;lastName&quot;: &quot;Homenick&quot;,
+    &quot;email&quot;: &quot;lynwood.ratke@gmail.com&quot;,
+    &quot;phone&quot;: &quot;(307) 541-5527 x2324&quot;,
+    &quot;username&quot;: &quot;jan.weissnat&quot;,
+    &quot;password&quot;: &quot;Nc0*JqND2vvR&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;19103 Tobi Ports&quot;,
+        &quot;city&quot;: &quot;Kandybury&quot;,
+        &quot;country&quot;: &quot;Sao Tome and Principe&quot;,
+        &quot;zipCode&quot;: &quot;57507&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: e5b346bb-6d52-44cf-819a-06669b294e5d</div>
+            <div>X-Correlation-Id: 07a5c096-454b-4e6e-a1be-b1e1647daf5f</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: e5b346bb-6d52-44cf-819a-06669b294e5d&#39; -H &#39;X-Correlation-Id: 07a5c096-454b-4e6e-a1be-b1e1647daf5f&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Vilma&quot;,
+    &quot;lastName&quot;: &quot;Homenick&quot;,
+    &quot;email&quot;: &quot;lynwood.ratke@gmail.com&quot;,
+    &quot;phone&quot;: &quot;(307) 541-5527 x2324&quot;,
+    &quot;username&quot;: &quot;jan.weissnat&quot;,
+    &quot;password&quot;: &quot;Nc0*JqND2vvR&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;19103 Tobi Ports&quot;,
+        &quot;city&quot;: &quot;Kandybury&quot;,
+        &quot;country&quot;: &quot;Sao Tome and Principe&quot;,
+        &quot;zipCode&quot;: &quot;57507&quot;
+    }
+}&#39;
+    </div>
+

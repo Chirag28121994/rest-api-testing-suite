@@ -1,0 +1,55 @@
+<div>POST to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Candi&quot;,
+    &quot;lastName&quot;: &quot;Shanahan&quot;,
+    &quot;email&quot;: &quot;neomi.flatley@gmail.com&quot;,
+    &quot;phone&quot;: &quot;832.908.5063&quot;,
+    &quot;username&quot;: &quot;kraig.corwin&quot;,
+    &quot;password&quot;: &quot;E#sG9Ng4sacQ5&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;44386 Kassulke Haven&quot;,
+        &quot;city&quot;: &quot;South Chuland&quot;,
+        &quot;country&quot;: &quot;Venezuela&quot;,
+        &quot;zipCode&quot;: &quot;50606-8494&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer null</div>
+            <div>X-User-Type: guest</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: d83633c6-8710-421d-a682-c5f8fdb70b2c</div>
+            <div>X-Correlation-Id: 2eff580d-7459-40b6-8b37-009df84bd83c</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer null&#39; -H &#39;X-User-Type: guest&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: d83633c6-8710-421d-a682-c5f8fdb70b2c&#39; -H &#39;X-Correlation-Id: 2eff580d-7459-40b6-8b37-009df84bd83c&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Candi&quot;,
+    &quot;lastName&quot;: &quot;Shanahan&quot;,
+    &quot;email&quot;: &quot;neomi.flatley@gmail.com&quot;,
+    &quot;phone&quot;: &quot;832.908.5063&quot;,
+    &quot;username&quot;: &quot;kraig.corwin&quot;,
+    &quot;password&quot;: &quot;E#sG9Ng4sacQ5&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;44386 Kassulke Haven&quot;,
+        &quot;city&quot;: &quot;South Chuland&quot;,
+        &quot;country&quot;: &quot;Venezuela&quot;,
+        &quot;zipCode&quot;: &quot;50606-8494&quot;
+    }
+}&#39;
+    </div>
+

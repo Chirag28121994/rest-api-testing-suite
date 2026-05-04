@@ -1,0 +1,55 @@
+<div>POST to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Kurtis&quot;,
+    &quot;lastName&quot;: &quot;McDermott&quot;,
+    &quot;email&quot;: &quot;luci.predovic@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;(234) 516-2626 x0273&quot;,
+    &quot;username&quot;: &quot;jaye.gerhold&quot;,
+    &quot;password&quot;: &quot;@0WV84VR3**&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;63811 Becker Passage&quot;,
+        &quot;city&quot;: &quot;Jovitaton&quot;,
+        &quot;country&quot;: &quot;Christmas Island&quot;,
+        &quot;zipCode&quot;: &quot;24249-8481&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer null</div>
+            <div>X-User-Type: internal_service</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 969a1f64-9c5d-4f58-8745-4319414a747b</div>
+            <div>X-Correlation-Id: dbbebadc-c8af-4de9-bccf-06b53ed43d30</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer null&#39; -H &#39;X-User-Type: internal_service&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 969a1f64-9c5d-4f58-8745-4319414a747b&#39; -H &#39;X-Correlation-Id: dbbebadc-c8af-4de9-bccf-06b53ed43d30&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Kurtis&quot;,
+    &quot;lastName&quot;: &quot;McDermott&quot;,
+    &quot;email&quot;: &quot;luci.predovic@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;(234) 516-2626 x0273&quot;,
+    &quot;username&quot;: &quot;jaye.gerhold&quot;,
+    &quot;password&quot;: &quot;@0WV84VR3**&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;63811 Becker Passage&quot;,
+        &quot;city&quot;: &quot;Jovitaton&quot;,
+        &quot;country&quot;: &quot;Christmas Island&quot;,
+        &quot;zipCode&quot;: &quot;24249-8481&quot;
+    }
+}&#39;
+    </div>
+

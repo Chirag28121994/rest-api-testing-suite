@@ -1,0 +1,31 @@
+# testdata/user-management/users.yaml
+# Shared user test data across envs/regions (overridable per env/region/lang folder)
+
+validUsers:
+  - firstName: "John"
+    lastName:  "Doe"
+    email:     "john.doe@example.com"
+    role:      "standard"
+
+  - firstName: "Jane"
+    lastName:  "Smith"
+    email:     "jane.smith@example.com"
+    role:      "premium"
+
+invalidUsers:
+  - firstName: ""
+    lastName:  ""
+    email:     "not-an-email"
+    expectedError: "VALIDATION_ERROR"
+
+  - firstName: "A"
+    lastName:  "B"
+    email:     "ab@x.co"
+    password:  "weak"
+    expectedError: "PASSWORD_TOO_WEAK"
+
+adminUser:
+  firstName: "Admin"
+  lastName:  "User"
+  email:     "admin@example.com"
+  role:      "admin"

@@ -1,0 +1,55 @@
+<div>GET to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Waldo&quot;,
+    &quot;lastName&quot;: &quot;Bayer&quot;,
+    &quot;email&quot;: &quot;ruben.schmitt@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;(425) 914-4034 x6869&quot;,
+    &quot;username&quot;: &quot;brendan.hermann&quot;,
+    &quot;password&quot;: &quot;wz^%68*Temy&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;7704 Hyatt River&quot;,
+        &quot;city&quot;: &quot;Nickhaven&quot;,
+        &quot;country&quot;: &quot;Slovenia&quot;,
+        &quot;zipCode&quot;: &quot;29317&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 06d403ed-e3fb-49e0-a9dc-680cc2c4d91b</div>
+            <div>X-Correlation-Id: 594c182a-c1f0-4954-8280-cec7ed927511</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X GET &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 06d403ed-e3fb-49e0-a9dc-680cc2c4d91b&#39; -H &#39;X-Correlation-Id: 594c182a-c1f0-4954-8280-cec7ed927511&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Waldo&quot;,
+    &quot;lastName&quot;: &quot;Bayer&quot;,
+    &quot;email&quot;: &quot;ruben.schmitt@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;(425) 914-4034 x6869&quot;,
+    &quot;username&quot;: &quot;brendan.hermann&quot;,
+    &quot;password&quot;: &quot;wz^%68*Temy&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;7704 Hyatt River&quot;,
+        &quot;city&quot;: &quot;Nickhaven&quot;,
+        &quot;country&quot;: &quot;Slovenia&quot;,
+        &quot;zipCode&quot;: &quot;29317&quot;
+    }
+}&#39;
+    </div>
+

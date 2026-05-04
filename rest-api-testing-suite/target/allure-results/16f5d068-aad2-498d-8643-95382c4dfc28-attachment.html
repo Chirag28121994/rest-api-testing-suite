@@ -1,0 +1,55 @@
+<div>POST to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Floyd&quot;,
+    &quot;lastName&quot;: &quot;Quitzon&quot;,
+    &quot;email&quot;: &quot;michale.bauch@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;(510) 201-8925 x2887&quot;,
+    &quot;username&quot;: &quot;jean.ullrich&quot;,
+    &quot;password&quot;: &quot;P#10@XIB^a#f&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;7311 Jess Parkways&quot;,
+        &quot;city&quot;: &quot;Dejatown&quot;,
+        &quot;country&quot;: &quot;Faroe Islands&quot;,
+        &quot;zipCode&quot;: &quot;33638&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 887ab631-811f-4440-8189-d89c9eff7d59</div>
+            <div>X-Correlation-Id: 02958fe9-8b1c-4344-a8f2-3cc8cf0b7d0f</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 887ab631-811f-4440-8189-d89c9eff7d59&#39; -H &#39;X-Correlation-Id: 02958fe9-8b1c-4344-a8f2-3cc8cf0b7d0f&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Floyd&quot;,
+    &quot;lastName&quot;: &quot;Quitzon&quot;,
+    &quot;email&quot;: &quot;michale.bauch@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;(510) 201-8925 x2887&quot;,
+    &quot;username&quot;: &quot;jean.ullrich&quot;,
+    &quot;password&quot;: &quot;P#10@XIB^a#f&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;7311 Jess Parkways&quot;,
+        &quot;city&quot;: &quot;Dejatown&quot;,
+        &quot;country&quot;: &quot;Faroe Islands&quot;,
+        &quot;zipCode&quot;: &quot;33638&quot;
+    }
+}&#39;
+    </div>
+

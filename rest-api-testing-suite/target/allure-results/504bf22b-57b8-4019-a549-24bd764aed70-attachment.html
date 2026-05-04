@@ -1,0 +1,55 @@
+<div>GET to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Major&quot;,
+    &quot;lastName&quot;: &quot;Johnston&quot;,
+    &quot;email&quot;: &quot;dion.reinger@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;1-631-240-0583 x9748&quot;,
+    &quot;username&quot;: &quot;millard.ortiz&quot;,
+    &quot;password&quot;: &quot;NT8hI%0$xw^4!&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;9342 Joni Brook&quot;,
+        &quot;city&quot;: &quot;Nikolausport&quot;,
+        &quot;country&quot;: &quot;Iran&quot;,
+        &quot;zipCode&quot;: &quot;35352&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 907c9572-a12d-450c-8634-b8bce355c26b</div>
+            <div>X-Correlation-Id: 813f49f6-0333-423d-adc5-80c4544770ac</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X GET &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 907c9572-a12d-450c-8634-b8bce355c26b&#39; -H &#39;X-Correlation-Id: 813f49f6-0333-423d-adc5-80c4544770ac&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Major&quot;,
+    &quot;lastName&quot;: &quot;Johnston&quot;,
+    &quot;email&quot;: &quot;dion.reinger@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;1-631-240-0583 x9748&quot;,
+    &quot;username&quot;: &quot;millard.ortiz&quot;,
+    &quot;password&quot;: &quot;NT8hI%0$xw^4!&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;9342 Joni Brook&quot;,
+        &quot;city&quot;: &quot;Nikolausport&quot;,
+        &quot;country&quot;: &quot;Iran&quot;,
+        &quot;zipCode&quot;: &quot;35352&quot;
+    }
+}&#39;
+    </div>
+

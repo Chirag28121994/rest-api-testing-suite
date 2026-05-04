@@ -1,0 +1,55 @@
+<div>POST to https://api-dev.apac.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Marlyn&quot;,
+    &quot;lastName&quot;: &quot;Schuppe&quot;,
+    &quot;email&quot;: &quot;jamison.botsford@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;1-704-331-1527 x2044&quot;,
+    &quot;username&quot;: &quot;vennie.reinger&quot;,
+    &quot;password&quot;: &quot;jBV23@@o4rCamY4I&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;6593 Kovacek Flat&quot;,
+        &quot;city&quot;: &quot;South Erynville&quot;,
+        &quot;country&quot;: &quot;Kenya&quot;,
+        &quot;zipCode&quot;: &quot;24166&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer null</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: apac</div>
+            <div>X-Request-Id: 4fe7d0c3-d2b6-44a3-b072-e183016e8571</div>
+            <div>X-Correlation-Id: 903a0d8a-4ff6-4c21-94a1-df504fb8b025</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://api-dev.apac.example.com/v1/users&#39; -H &#39;Authorization: Bearer null&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: apac&#39; -H &#39;X-Request-Id: 4fe7d0c3-d2b6-44a3-b072-e183016e8571&#39; -H &#39;X-Correlation-Id: 903a0d8a-4ff6-4c21-94a1-df504fb8b025&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Marlyn&quot;,
+    &quot;lastName&quot;: &quot;Schuppe&quot;,
+    &quot;email&quot;: &quot;jamison.botsford@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;1-704-331-1527 x2044&quot;,
+    &quot;username&quot;: &quot;vennie.reinger&quot;,
+    &quot;password&quot;: &quot;jBV23@@o4rCamY4I&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;6593 Kovacek Flat&quot;,
+        &quot;city&quot;: &quot;South Erynville&quot;,
+        &quot;country&quot;: &quot;Kenya&quot;,
+        &quot;zipCode&quot;: &quot;24166&quot;
+    }
+}&#39;
+    </div>
+

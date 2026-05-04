@@ -1,0 +1,55 @@
+<div>POST to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Aisha&quot;,
+    &quot;lastName&quot;: &quot;Oberbrunner&quot;,
+    &quot;email&quot;: &quot;lea.thompson@yahoo.com&quot;,
+    &quot;phone&quot;: &quot;337-912-2437 x9333&quot;,
+    &quot;username&quot;: &quot;elliot.crona&quot;,
+    &quot;password&quot;: &quot;qE2XO*#T*2&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;1276 O&#39;Kon Lights&quot;,
+        &quot;city&quot;: &quot;New Javier&quot;,
+        &quot;country&quot;: &quot;Jersey&quot;,
+        &quot;zipCode&quot;: &quot;53951-5000&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer null</div>
+            <div>X-User-Type: internal_service</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 180dbb30-e2cf-45b6-afc2-c486fd3537d8</div>
+            <div>X-Correlation-Id: aa5119d3-8f10-4641-b6da-ef3601295a39</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer null&#39; -H &#39;X-User-Type: internal_service&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 180dbb30-e2cf-45b6-afc2-c486fd3537d8&#39; -H &#39;X-Correlation-Id: aa5119d3-8f10-4641-b6da-ef3601295a39&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Aisha&quot;,
+    &quot;lastName&quot;: &quot;Oberbrunner&quot;,
+    &quot;email&quot;: &quot;lea.thompson@yahoo.com&quot;,
+    &quot;phone&quot;: &quot;337-912-2437 x9333&quot;,
+    &quot;username&quot;: &quot;elliot.crona&quot;,
+    &quot;password&quot;: &quot;qE2XO*#T*2&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;1276 O&#39;Kon Lights&quot;,
+        &quot;city&quot;: &quot;New Javier&quot;,
+        &quot;country&quot;: &quot;Jersey&quot;,
+        &quot;zipCode&quot;: &quot;53951-5000&quot;
+    }
+}&#39;
+    </div>
+

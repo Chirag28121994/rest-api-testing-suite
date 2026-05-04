@@ -1,0 +1,55 @@
+<div>POST to https://api-dev.eu.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Dallas&quot;,
+    &quot;lastName&quot;: &quot;Lubowitz&quot;,
+    &quot;email&quot;: &quot;katelynn.vandervort@gmail.com&quot;,
+    &quot;phone&quot;: &quot;(314) 515-9357&quot;,
+    &quot;username&quot;: &quot;marva.lubowitz&quot;,
+    &quot;password&quot;: &quot;UuV^I9lIXGh0w4D8sIB&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;22875 Ondricka Motorway&quot;,
+        &quot;city&quot;: &quot;Medaland&quot;,
+        &quot;country&quot;: &quot;Slovakia (Slovak Republic)&quot;,
+        &quot;zipCode&quot;: &quot;45604-1125&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer null</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: eu</div>
+            <div>X-Request-Id: 66c702f1-8b12-4861-a568-6d1efa297ac9</div>
+            <div>X-Correlation-Id: 2f51065e-cb41-4100-8326-d20322a5daec</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://api-dev.eu.example.com/v1/users&#39; -H &#39;Authorization: Bearer null&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: eu&#39; -H &#39;X-Request-Id: 66c702f1-8b12-4861-a568-6d1efa297ac9&#39; -H &#39;X-Correlation-Id: 2f51065e-cb41-4100-8326-d20322a5daec&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Dallas&quot;,
+    &quot;lastName&quot;: &quot;Lubowitz&quot;,
+    &quot;email&quot;: &quot;katelynn.vandervort@gmail.com&quot;,
+    &quot;phone&quot;: &quot;(314) 515-9357&quot;,
+    &quot;username&quot;: &quot;marva.lubowitz&quot;,
+    &quot;password&quot;: &quot;UuV^I9lIXGh0w4D8sIB&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;22875 Ondricka Motorway&quot;,
+        &quot;city&quot;: &quot;Medaland&quot;,
+        &quot;country&quot;: &quot;Slovakia (Slovak Republic)&quot;,
+        &quot;zipCode&quot;: &quot;45604-1125&quot;
+    }
+}&#39;
+    </div>
+

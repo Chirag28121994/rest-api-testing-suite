@@ -1,0 +1,55 @@
+<div>GET to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Brett&quot;,
+    &quot;lastName&quot;: &quot;Farrell&quot;,
+    &quot;email&quot;: &quot;kassandra.labadie@gmail.com&quot;,
+    &quot;phone&quot;: &quot;1-484-229-4863 x5260&quot;,
+    &quot;username&quot;: &quot;isadora.zemlak&quot;,
+    &quot;password&quot;: &quot;e@Uzc0Wv4z*B&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;59201 Hermiston Road&quot;,
+        &quot;city&quot;: &quot;Krajcikburgh&quot;,
+        &quot;country&quot;: &quot;Malta&quot;,
+        &quot;zipCode&quot;: &quot;65337-2823&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 36b5b8c0-e58c-4abb-817a-1bac357da895</div>
+            <div>X-Correlation-Id: 9c00b5da-de64-4d4e-8423-069cfba95a61</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X GET &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 36b5b8c0-e58c-4abb-817a-1bac357da895&#39; -H &#39;X-Correlation-Id: 9c00b5da-de64-4d4e-8423-069cfba95a61&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Brett&quot;,
+    &quot;lastName&quot;: &quot;Farrell&quot;,
+    &quot;email&quot;: &quot;kassandra.labadie@gmail.com&quot;,
+    &quot;phone&quot;: &quot;1-484-229-4863 x5260&quot;,
+    &quot;username&quot;: &quot;isadora.zemlak&quot;,
+    &quot;password&quot;: &quot;e@Uzc0Wv4z*B&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;59201 Hermiston Road&quot;,
+        &quot;city&quot;: &quot;Krajcikburgh&quot;,
+        &quot;country&quot;: &quot;Malta&quot;,
+        &quot;zipCode&quot;: &quot;65337-2823&quot;
+    }
+}&#39;
+    </div>
+

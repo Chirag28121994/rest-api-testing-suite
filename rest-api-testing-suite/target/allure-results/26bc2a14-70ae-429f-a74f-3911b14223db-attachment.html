@@ -1,0 +1,53 @@
+<div>POST to https://orders-dev.us.example.com/v1/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;customerId&quot;: &quot;8479a7f7-5d98-4dcc-b69a-88346770ffcb&quot;,
+    &quot;items&quot;: [
+        {
+            &quot;productId&quot;: &quot;prod-001&quot;,
+            &quot;quantity&quot;: 2
+        },
+        {
+            &quot;productId&quot;: &quot;prod-002&quot;,
+            &quot;quantity&quot;: 1
+        }
+    ],
+    &quot;shippingAddress&quot;: &quot;201 Remona Knolls, Anaberg, Cyprus&quot;
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 266bdf8f-a61e-4563-af3b-45d19dbc6fcb</div>
+            <div>X-Correlation-Id: 55efdd87-1726-4c1a-9d39-5056a6e3df6c</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://orders-dev.us.example.com/v1/orders&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 266bdf8f-a61e-4563-af3b-45d19dbc6fcb&#39; -H &#39;X-Correlation-Id: 55efdd87-1726-4c1a-9d39-5056a6e3df6c&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;customerId&quot;: &quot;8479a7f7-5d98-4dcc-b69a-88346770ffcb&quot;,
+    &quot;items&quot;: [
+        {
+            &quot;productId&quot;: &quot;prod-001&quot;,
+            &quot;quantity&quot;: 2
+        },
+        {
+            &quot;productId&quot;: &quot;prod-002&quot;,
+            &quot;quantity&quot;: 1
+        }
+    ],
+    &quot;shippingAddress&quot;: &quot;201 Remona Knolls, Anaberg, Cyprus&quot;
+}&#39;
+    </div>
+

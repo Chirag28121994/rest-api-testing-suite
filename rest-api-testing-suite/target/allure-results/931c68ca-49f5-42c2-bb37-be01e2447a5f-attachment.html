@@ -1,0 +1,55 @@
+<div>POST to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Todd&quot;,
+    &quot;lastName&quot;: &quot;Champlin&quot;,
+    &quot;email&quot;: &quot;bret.boehm@yahoo.com&quot;,
+    &quot;phone&quot;: &quot;(351) 570-3359&quot;,
+    &quot;username&quot;: &quot;charlott.dooley&quot;,
+    &quot;password&quot;: &quot;17OPF4g86%497c2x4dJ&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;64888 Ben Road&quot;,
+        &quot;city&quot;: &quot;Gibsonland&quot;,
+        &quot;country&quot;: &quot;Andorra&quot;,
+        &quot;zipCode&quot;: &quot;46698-5744&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer null</div>
+            <div>X-User-Type: guest</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: aa01388b-b101-4146-8cb1-1515bfcdb629</div>
+            <div>X-Correlation-Id: ecb32df8-0f4f-4934-8470-7305a26ce785</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer null&#39; -H &#39;X-User-Type: guest&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: aa01388b-b101-4146-8cb1-1515bfcdb629&#39; -H &#39;X-Correlation-Id: ecb32df8-0f4f-4934-8470-7305a26ce785&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Todd&quot;,
+    &quot;lastName&quot;: &quot;Champlin&quot;,
+    &quot;email&quot;: &quot;bret.boehm@yahoo.com&quot;,
+    &quot;phone&quot;: &quot;(351) 570-3359&quot;,
+    &quot;username&quot;: &quot;charlott.dooley&quot;,
+    &quot;password&quot;: &quot;17OPF4g86%497c2x4dJ&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;64888 Ben Road&quot;,
+        &quot;city&quot;: &quot;Gibsonland&quot;,
+        &quot;country&quot;: &quot;Andorra&quot;,
+        &quot;zipCode&quot;: &quot;46698-5744&quot;
+    }
+}&#39;
+    </div>
+

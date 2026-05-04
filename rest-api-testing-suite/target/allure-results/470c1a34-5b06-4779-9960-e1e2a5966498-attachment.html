@@ -1,0 +1,55 @@
+<div>GET to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Weston&quot;,
+    &quot;lastName&quot;: &quot;Koelpin&quot;,
+    &quot;email&quot;: &quot;bill.muller@yahoo.com&quot;,
+    &quot;phone&quot;: &quot;(947) 925-8395&quot;,
+    &quot;username&quot;: &quot;merrilee.larson&quot;,
+    &quot;password&quot;: &quot;Gg67U$%97Gg$7fjBB&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;331 Howell Creek&quot;,
+        &quot;city&quot;: &quot;Crooksmouth&quot;,
+        &quot;country&quot;: &quot;Pitcairn Islands&quot;,
+        &quot;zipCode&quot;: &quot;95050-0475&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder</div>
+            <div>X-User-Type: standard</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: df51854a-4312-4a6a-bb7e-1e3e8ef5b576</div>
+            <div>X-Correlation-Id: 9c00b5da-de64-4d4e-8423-069cfba95a61</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X GET &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-standard-placeholder&#39; -H &#39;X-User-Type: standard&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: df51854a-4312-4a6a-bb7e-1e3e8ef5b576&#39; -H &#39;X-Correlation-Id: 9c00b5da-de64-4d4e-8423-069cfba95a61&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Weston&quot;,
+    &quot;lastName&quot;: &quot;Koelpin&quot;,
+    &quot;email&quot;: &quot;bill.muller@yahoo.com&quot;,
+    &quot;phone&quot;: &quot;(947) 925-8395&quot;,
+    &quot;username&quot;: &quot;merrilee.larson&quot;,
+    &quot;password&quot;: &quot;Gg67U$%97Gg$7fjBB&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;331 Howell Creek&quot;,
+        &quot;city&quot;: &quot;Crooksmouth&quot;,
+        &quot;country&quot;: &quot;Pitcairn Islands&quot;,
+        &quot;zipCode&quot;: &quot;95050-0475&quot;
+    }
+}&#39;
+    </div>
+

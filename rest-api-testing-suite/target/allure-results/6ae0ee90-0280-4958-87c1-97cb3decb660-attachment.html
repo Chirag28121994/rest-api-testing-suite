@@ -1,0 +1,55 @@
+<div>POST to https://users-dev.us.example.com/v1/users</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;firstName&quot;: &quot;Karyl&quot;,
+    &quot;lastName&quot;: &quot;Zemlak&quot;,
+    &quot;email&quot;: &quot;sabrina.howe@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;(281) 856-3709&quot;,
+    &quot;username&quot;: &quot;myong.white&quot;,
+    &quot;password&quot;: &quot;610@2NdY%D&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;2737 Emery Drive&quot;,
+        &quot;city&quot;: &quot;East Morris&quot;,
+        &quot;country&quot;: &quot;Tuvalu&quot;,
+        &quot;zipCode&quot;: &quot;49696&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-admin-placeholder</div>
+            <div>X-User-Type: admin</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: a6444b7d-9ab3-4004-a7ba-f10a407a15f4</div>
+            <div>X-Correlation-Id: 4473ec2a-0086-4021-aa10-2836ed1b8fd2</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://users-dev.us.example.com/v1/users&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-admin-placeholder&#39; -H &#39;X-User-Type: admin&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: a6444b7d-9ab3-4004-a7ba-f10a407a15f4&#39; -H &#39;X-Correlation-Id: 4473ec2a-0086-4021-aa10-2836ed1b8fd2&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;firstName&quot;: &quot;Karyl&quot;,
+    &quot;lastName&quot;: &quot;Zemlak&quot;,
+    &quot;email&quot;: &quot;sabrina.howe@hotmail.com&quot;,
+    &quot;phone&quot;: &quot;(281) 856-3709&quot;,
+    &quot;username&quot;: &quot;myong.white&quot;,
+    &quot;password&quot;: &quot;610@2NdY%D&quot;,
+    &quot;role&quot;: &quot;USER&quot;,
+    &quot;address&quot;: {
+        &quot;street&quot;: &quot;2737 Emery Drive&quot;,
+        &quot;city&quot;: &quot;East Morris&quot;,
+        &quot;country&quot;: &quot;Tuvalu&quot;,
+        &quot;zipCode&quot;: &quot;49696&quot;
+    }
+}&#39;
+    </div>
+

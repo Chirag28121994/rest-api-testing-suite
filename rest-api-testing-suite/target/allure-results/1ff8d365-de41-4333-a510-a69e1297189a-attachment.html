@@ -1,0 +1,41 @@
+<div>POST to https://products-dev.us.example.com/v1/products</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;name&quot;: &quot;Intelligent Iron Bag&quot;,
+    &quot;description&quot;: &quot;Dolorum distinctio nostrum.&quot;,
+    &quot;price&quot;: 2.97,
+    &quot;currency&quot;: &quot;USD&quot;,
+    &quot;sku&quot;: &quot;SKU-MOMZFZSD&quot;,
+    &quot;stock&quot;: 240
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-admin-placeholder</div>
+            <div>X-User-Type: admin</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: 1240c899-26ab-4c20-b29c-fb08a4e1b213</div>
+            <div>X-Correlation-Id: 5d0063ab-4499-47cb-bb19-acd68e8bf3ce</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://products-dev.us.example.com/v1/products&#39; -H &#39;Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.dev-us-admin-placeholder&#39; -H &#39;X-User-Type: admin&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: 1240c899-26ab-4c20-b29c-fb08a4e1b213&#39; -H &#39;X-Correlation-Id: 5d0063ab-4499-47cb-bb19-acd68e8bf3ce&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;name&quot;: &quot;Intelligent Iron Bag&quot;,
+    &quot;description&quot;: &quot;Dolorum distinctio nostrum.&quot;,
+    &quot;price&quot;: 2.97,
+    &quot;currency&quot;: &quot;USD&quot;,
+    &quot;sku&quot;: &quot;SKU-MOMZFZSD&quot;,
+    &quot;stock&quot;: 240
+}&#39;
+    </div>
+

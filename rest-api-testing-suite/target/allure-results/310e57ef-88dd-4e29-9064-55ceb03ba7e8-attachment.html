@@ -1,0 +1,34 @@
+<div>POST to https://orders-dev.us.example.com/v1/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;customerId&quot;: &quot;guest&quot;,
+    &quot;items&quot;: null,
+    &quot;shippingAddress&quot;: null
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>X-User-Type: guest</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>X-Region: us</div>
+            <div>X-Request-Id: cc7d91e7-22c0-4dd8-bb8f-a50edc7fef02</div>
+            <div>X-Correlation-Id: 83067f8c-30ef-4bcd-84b6-eb28c1a9f6d4</div>
+            <div>Accept-Language: en-US,en;q=0.9</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://orders-dev.us.example.com/v1/orders&#39; -H &#39;X-User-Type: guest&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;X-Region: us&#39; -H &#39;X-Request-Id: cc7d91e7-22c0-4dd8-bb8f-a50edc7fef02&#39; -H &#39;X-Correlation-Id: 83067f8c-30ef-4bcd-84b6-eb28c1a9f6d4&#39; -H &#39;Accept-Language: en-US,en;q=0.9&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;customerId&quot;: &quot;guest&quot;,
+    &quot;items&quot;: null,
+    &quot;shippingAddress&quot;: null
+}&#39;
+    </div>
+
