@@ -5,11 +5,9 @@ import com.api.framework.model.ApiResponse;
 import io.qameta.allure.Allure;
 import io.qameta.allure.model.Label;
 import lombok.extern.slf4j.Slf4j;
-import org.jetbrains.annotations.NotNull;
 
 import java.io.ByteArrayInputStream;
 import java.nio.charset.StandardCharsets;
-import java.util.Optional;
 
 /**
  * Convenience wrappers around the Allure Java API for attaching
@@ -40,7 +38,7 @@ public final class AllureManager {
 
     // ─── Response attachment ──────────────────────────────────────────────────
 
-    public static void attachResponse(@NotNull ApiResponse response) {
+    public static void attachResponse(ApiResponse response) {
         String title = "[%s %s] → %d".formatted(
                 response.getHttpMethod(), response.getRequestUrl(),
                 response.getStatusCode());
@@ -76,20 +74,9 @@ public final class AllureManager {
 
     // ─── Internals ────────────────────────────────────────────────────────────
 
-    @NotNull
-    private static String formatHeaders(@NotNull ApiResponse response) {
+    private static String formatHeaders(ApiResponse response) {
         var sb = new StringBuilder();
         response.getHeaders().forEach((k, v) -> sb.append(k).append(": ").append(v).append("\n"));
         return sb.toString();
-    }
-
-    public static void updateStep(String description) {
-        Optional<String> uuid = Optional.ofNullable(testContext.get().getTestUuid());
-        if (uuid.isPresent()) {
-            Allure.getLifecycle().updateTestCase(uuid.get(), tc -> tc.setName(description));
-        } else {
-            // Log a clean warning instead of letting Allure throw an Exception
-            System.out.println("Warning: Allure UUID not found for current thread.");
-        }
     }
 }

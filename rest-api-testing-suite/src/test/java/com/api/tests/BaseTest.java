@@ -7,6 +7,7 @@ import com.api.framework.config.TestContext;
 import com.api.framework.enums.*;
 import com.api.framework.report.AllureManager;
 import com.api.framework.report.ExtentReportManager;
+import com.api.framework.retry.RetryAnalyzer;
 import io.qameta.allure.Step;
 import lombok.extern.slf4j.Slf4j;
 import org.testng.ITestContext;
@@ -41,8 +42,6 @@ public abstract class BaseTest {
     protected final ApiClient              apiClient       = ApiClient.getInstance();
     protected final RetryableApiClient     retryClient     = RetryableApiClient.withDefaults();
     protected final VirtualThreadApiClient vtClient        = VirtualThreadApiClient.getInstance();
-    public TestContext context;
-    protected static ThreadLocal<TestContext> testContext = new ThreadLocal<>();
 
     // ─── Suite lifecycle ─────────────────────────────────────────────────────
 
@@ -51,13 +50,6 @@ public abstract class BaseTest {
         String suiteName = Reporter.getCurrentTestResult().getTestContext().getSuite().getName();
         log.info("=== Suite starting: {} ===", suiteName);
         ExtentReportManager.getExtent(); // eager init
-    }
-
-    @BeforeMethod(alwaysRun = true)
-    public void setUpContext(Method method) {
-        TestContext context = new TestContext();
-        // Initialize your drivers/clients here
-        testContext.set(context);
     }
 
     @AfterSuite(alwaysRun = true)
@@ -71,18 +63,16 @@ public abstract class BaseTest {
     @BeforeMethod(alwaysRun = true)
     public void initContextFromSuiteParams(ITestContext ctx) {
         // Only initialise if a data-provider @BeforeMethod hasn't already done so
-        //if (!isContextInitialised()) {
+        if (!isContextInitialised()) {
             TestContext.set(buildContextFromSuiteParams(ctx));
-        //}
+        }
         AllureManager.attachContextLabels();
         log.debug("Context ready: {}", TestContext.get());
     }
 
-
     @AfterMethod(alwaysRun = true)
     public void tearDown() {
         TestContext.clear();
-        ExtentReportManager.removeTest();
     }
 
     // ─── Data-provider helper (call from @BeforeMethod or test method) ─────────
@@ -93,7 +83,7 @@ public abstract class BaseTest {
      */
     @Step("Initialise TestContext: env={0} region={1} domain={2} lang={3} user={4} auth={5}")
     protected void initContext(Environment env, Region region, Domain domain,
-                                Language lang, UserType userType, AuthType authType) {
+                               Language lang, UserType userType, AuthType authType) {
         TestContext.set(TestContext.builder()
                 .environment(env)
                 .region(region)
